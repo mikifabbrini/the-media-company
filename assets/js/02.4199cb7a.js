@@ -3,7 +3,7 @@
   "use strict";
 
   var riavviaPila = null;
-  var PG = ['home','integrate','ooh','maxi-affissioni','dooh','stazioni','radiotv','taxiadv','campagne-taxi','simulatore','travel','richiesta','progetti','approfondimenti','contattaci','privacy','cookie'];
+  var PG = ['home','integrate','ooh','maxi-affissioni','dooh','radiotv','taxiadv','campagne-taxi','simulatore','travel','richiesta','progetti','approfondimenti','contattaci','privacy','cookie'];
 
   /* ── pagine separate ──────────────────────────────────────────────────
      Il sito gira in due modi. Come pagina unica (anteprima locale, artifact)
@@ -282,13 +282,12 @@
     card.classList.add('segnalata');
   }
   /* ── modulo a due passi ─────────────────────────────────
-     "A che punto sei?" apre la domanda giusta: come preferisci
-     conoscerci, che campagna, oppure altro. Il pulsante "Un incontro
-     in sede" accende la spunta dell'appuntamento e il calendario. */
+     "Oggetto della richiesta": pianificare una campagna (con il tipo)
+     oppure informazioni generali. Il 2/11 Michele ha tolto "Altro" e le
+     pillole presentazione via email, telefonata, incontro in sede. */
   var PLACEHOLDER_MSG = {
     conoscere: 'Di cosa si occupa la tua azienda e cosa vorresti sapere di noi.',
-    campagna:  'L’obiettivo, la città, il periodo… raccontaci di cosa hai bisogno.',
-    altro:     'Scrivici la tua domanda.'
+    campagna:  'L’obiettivo, la città, il periodo… raccontaci di cosa hai bisogno.'
   };
   /* chi arriva dal pulsante del barter trova un suggerimento suo nel
      messaggio (29/10/2026). Non e' una voce della tendina: Michele lo vuole
@@ -319,15 +318,11 @@
     if(msg){ msg.placeholder = suggerimentoMsg(punto); }
     if(lab){ lab.textContent = punto === 'conoscere' ? 'Messaggio (facoltativo)' : 'Messaggio'; }
   }
-  /* quello che parte con l'invio, in parole: "Vorrei conoscervi · Una telefonata" */
+  /* quello che parte con l'invio, in parole: "Informazioni generali" oppure il tipo di campagna */
   window.tmcMotivoScelto = function(){
     var punto = puntoScelto();
-    if(punto === 'conoscere'){
-      var pil = document.querySelector('.punto-pil[aria-pressed="true"]');
-      return 'Vorrei conoscervi' + (pil ? ' · ' + pil.textContent.trim() : '');
-    }
-    if(punto === 'campagna'){ return document.getElementById('c-i').value; }
-    if(punto === 'altro'){ return document.getElementById('c-i2').value; }
+    if(punto === 'conoscere'){ return 'Informazioni generali'; }
+    if(punto === 'campagna'){ return 'Pianificare una campagna · ' + document.getElementById('c-i').value; }
     return 'Non indicato';
   };
   window.tmcPuntoAzzera = function(){
@@ -360,14 +355,13 @@
   })();
 
   function applicaMotivo(motivo){
-    /* "Vorrei conoscervi" e le voci di "Altro" hanno il loro passo;
-       tutto il resto e' un tipo di campagna */
+    /* i pulsanti del sito che chiedono di conoscerci (o "Altro") aprono
+       "Informazioni generali"; tutto il resto e' un tipo di campagna */
     daBarter = motivo === CAMBIO_MERCE;
-    var punto = motivo === 'Vorrei conoscervi' ? 'conoscere' :
-                ['Informazioni generali','TMC Travel','Altro'].indexOf(motivo) !== -1 ? 'altro' : 'campagna';
+    var punto = ['Vorrei conoscervi','Informazioni generali','TMC Travel','Altro'].indexOf(motivo) !== -1 ? 'conoscere' : 'campagna';
     scegliPunto(punto);
     var sceltaMotivo = punto === 'conoscere' ? document.querySelector('.punto-sc[aria-pressed="true"]') :
-                       document.getElementById(punto === 'altro' ? 'c-i2' : 'c-i');
+                       document.getElementById('c-i');
     if(!sceltaMotivo){ return; }
     if(sceltaMotivo.tagName === 'SELECT' && !daBarter){
       sceltaMotivo.value = motivo;
@@ -1478,14 +1472,17 @@
       /* un robot compila anche il campo nascosto: fingo un invio e non spedisco nulla */
       if(document.getElementById('c-web').value){ return; }
       var endpoint = '';
-      try{ endpoint = String(JSON.parse(document.getElementById('tmc-request-config').textContent).endpoint || '').trim(); }catch(e){}
+      /* sul sito vero si usa invia.php; su GitHub Pages e sul Mac, dove PHP non gira, l'indirizzo di prova */
+      var prova = location.protocol === 'file:' || /github\.io$|^localhost$|^127\./.test(location.hostname);
+      try{ var cfg = JSON.parse(document.getElementById('tmc-request-config').textContent);
+           endpoint = String((prova ? cfg.endpointProva : cfg.endpoint) || '').trim(); }catch(e){}
       function val(id){ return document.getElementById(id).value.trim(); }
       function mostraEsito(testo, ok){
         esitoTxt.textContent = testo;
         esito.classList.toggle('esito--ko', !ok);
         esito.classList.add('on');
       }
-      if(!/^https:\/\//.test(endpoint)){
+      if(!endpoint){
         mostraEsito('In questo momento il modulo non è disponibile: scrivici a segreteria@themediacompany.it.', false);
         return;
       }
@@ -1504,7 +1501,13 @@
       /* stato di attesa: il pulsante dice cosa sta succedendo */
       invia.disabled=true;
       invia.setAttribute('aria-busy','true');
-      invia.textContent = 'Invio in corso…';
+      /* la freccia scorre per almeno 1,9 secondi, anche se il server risponde prima */
+      var testoInvia = invia.querySelector('.invia-testo') || invia;
+      var partenza = Date.now();
+      var riuscito = false;
+      invia.classList.remove('fatto');
+      invia.classList.add('parte');
+      testoInvia.textContent = 'Invio in corso…';
       carica.inizia('contatti');
       var controllo = new AbortController();
       var scadenza = setTimeout(function(){ controllo.abort(); }, 20000);
@@ -1513,6 +1516,7 @@
         .then(function(r){ return r.json().then(function(j){ return { ok: r.ok, j: j }; }); })
         .then(function(res){
           if(!res.ok || (res.j.success !== true && res.j.success !== 'true')){ throw new Error('non confermato'); }
+          riuscito = true;
           mostraEsito('Grazie! Abbiamo ricevuto la tua richiesta: ti rispondiamo entro 48 ore.', true);
           modulo.reset();
           if(window.tmcPuntoAzzera){ window.tmcPuntoAzzera(); }
@@ -1529,9 +1533,22 @@
         .then(function(){
           clearTimeout(scadenza);
           carica.finisci('contatti');
-          invia.disabled=false;
-          invia.removeAttribute('aria-busy');
-          invia.textContent = 'Invia';
+          setTimeout(function(){
+            invia.classList.remove('parte');
+            invia.removeAttribute('aria-busy');
+            if(riuscito){
+              invia.classList.add('fatto');
+              testoInvia.textContent = 'Richiesta inviata';
+              setTimeout(function(){
+                invia.classList.remove('fatto');
+                testoInvia.textContent = 'Invia la richiesta';
+                invia.disabled=false;
+              }, 2200);
+            } else {
+              testoInvia.textContent = 'Invia la richiesta';
+              invia.disabled=false;
+            }
+          }, Math.max(0, 1900 - (Date.now() - partenza)));
         });
     });
 
@@ -1564,13 +1581,12 @@
     { t:'Archivio delle campagne taxi', s:'99 campagne e 379 fotografie', go:'campagne-taxi', k:'archivio taxi campagne fotografie clienti raccolta galleria' },
     { t:'OOH & DOOH',       s:'Affissioni, maxi affissioni e spazi digitali',      go:'ooh',      k:'ooh dooh affissioni maxi digitale schermi esterna citta media' },
     { t:'Pubblicità dinamica', s:'Taxi, bus e tram brandizzati',                            go:'taxiadv',  k:'taxi advertising mobilita urbana capillare campagne movimento' },
-    { t:'Campagne cross-mediali', s:'OOH e DOOH, dinamica, radio e TV, stampa, digital, engagement',  go:'integrate',k:'cross-mediali cross mediale integrate integrata piano media mix digital social web radio stampa one to one planning buying engagement guerrilla street marketing flash mob one-to-one' },
+    { t:'Campagne Cross-Mediali', s:'OOH e DOOH, dinamica, radio e TV, stampa, digital, engagement',  go:'integrate',k:'cross-mediali cross mediale integrate integrata piano media mix digital social web radio stampa one to one planning buying engagement guerrilla street marketing flash mob one-to-one' },
     { t:'Campagne Taxi',    s:'15.000 contatti al giorno per mezzo',              go:'taxiadv',  k:'taxi campagne mezzi contatti copertura' },
     { t:'Prova il simulatore', s:'Stima i contatti del tuo piano, canale per canale', go:'simulatore', k:'simulatore stima contatti calcolo copertura numeri prova' },
-    { t:'Maxi affissioni',  s:'Il formato più grande della pubblicità esterna',   go:'maxi-affissioni', k:'affissioni maxi manifesti poster impianti telo ponteggio parete dipinta facciata roma milano' },
-    { t:'DOOH e maxi LED',  s:'Schermi digitali in stazione, in metro e in città', go:'dooh',     k:'dooh digital out of home led maxi led schermi digitali totem videowall stazioni metro centri commerciali facciata' },
-    { t:'Grandi Stazioni e metro', s:'GO TV, maxi LED, domination e MUPI',          go:'stazioni', k:'grandi stazioni metro metropolitana go tv station domination mupi ledwall termini tiburtina milano centrale barberini cadorna napoli banchina tornelli ferroviarie' },
-    { t:'Campagne radio, TV e stampa', s:'Spot su emittenti nazionali e locali, TV, quotidiani e periodici', go:'radiotv', k:'radio tv televisione spot emittenti nazionali locali radiofonica advertising sky media publitalia mediaset rai cairo netflix canali kids bambini rds radio italia rtl 24 dimensione suono globo rock centro suono retesport radiosei ram power disco radio stampa quotidiani periodici giornali riviste carta stampata' },
+    { t:'OOH e Maxi affissioni',  s:'Il formato più grande della pubblicità esterna',   go:'maxi-affissioni', k:'affissioni maxi manifesti poster impianti telo ponteggio parete dipinta facciata roma milano' },
+    { t:'DOOH e Maxi LED',  s:'Schermi digitali in stazione, in metro e in città', go:'dooh',     k:'dooh digital out of home led maxi led schermi digitali totem videowall stazioni metro centri commerciali facciata' },
+    { t:'Campagne Radio, TV e Stampa', s:'Spot su emittenti nazionali e locali, TV, quotidiani e periodici', go:'radiotv', k:'radio tv televisione spot emittenti nazionali locali radiofonica advertising reti generaliste canali tematici pay tv streaming tv locali stampa quotidiani periodici giornali riviste carta stampata' },
     { t:'OOH / DOOH',       s:'Pubblicità esterna statica e digitale',            go:'ooh',      k:'ooh dooh digitale schermi led esterna' },
     { t:'Progetti',         s:'Le campagne portate in strada',                    go:'progetti', k:'progetti lavori portfolio campagne case study foto' },
     { t:'Approfondimenti',  s:'Guide e notizie dalle nostre campagne',            go:'approfondimenti', k:'approfondimenti guide articoli news notizie blog consigli come funziona quanto costa spiegazioni' },
@@ -2132,7 +2148,7 @@
       if(!voci.length){ return null; }
       var motivo = accesi.length > 1 ? 'Campagna cross-mediale' :
                    accesi[0] === 'taxi'  ? 'Pubblicit\u00e0 dinamica' :
-                   accesi[0] === 'ooh'   ? 'Campagna out of home' :
+                   accesi[0] === 'ooh'   ? 'Campagna Out of Home' :
                                            'Campagna radio, TV o stampa';
       /* voci = le targhette che si vedono (solo le quantita')
          dati = quello che parte davvero con l'invio, durata compresa */

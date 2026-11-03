@@ -130,7 +130,7 @@ async function createStage(canvas){[logo,mark]=await Promise.all([image(localAss
 }
 
 const routeIds=['integrate','taxiadv','ooh','radiotv'];
-const services=[['Campagne cross-mediali','/campagne-cross-mediali/'],['Pubblicità dinamica','/pubblicita-dinamica/'],['OOH e DOOH','/ooh-dooh/'],['Campagne radio, TV e stampa','/campagne-radio-tv/']];
+const services=[['Campagne Cross-Mediali','/campagne-cross-mediali/'],['Pubblicità dinamica','/pubblicita-dinamica/'],['OOH e DOOH','/ooh-dooh/'],['Campagne Radio, TV e Stampa','/campagne-radio-tv/']];
 const box=document.querySelector('.tmcs'),canvas=box.querySelector('canvas'),link=box.querySelector('.tmcs-link'),media=matchMedia('(prefers-reduced-motion: reduce)'),loading=box.querySelector('.tmcs-loading');
 let stage,current=0,paused=media.matches,visible=false,focused=false,timer=0,raf=0,time=0,last=0,drawn=0;
 function show(i){current=i;box.querySelector('h2').textContent=services[i][0];link.setAttribute('data-go',routeIds[i]);link.href=window.TMC_PAGINE?new URL(services[i][1].slice(1),document.baseURI).href:'#'+routeIds[i];link.setAttribute('aria-label','Scopri '+services[i][0]);if(stage){stage.draw(current,time);if(!media.matches)canvas.animate([{opacity:.25},{opacity:1}],{duration:350,easing:'ease-out'})}schedule()}

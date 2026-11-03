@@ -2472,6 +2472,10 @@ body.tmc-dialog-open{overflow:hidden}
 .mx .mx-chiusa .lead{margin:0;color:var(--ink)}
 @media(max-width:900px){.mx .mx-strip{grid-template-columns:repeat(2,1fr)}.mx .mx-due,.mx .mx-sel,.mx .mx-pan{grid-template-columns:minmax(0,1fr)}
 .mx .mx-tab{flex-direction:row;overflow-x:auto;scrollbar-width:none}.mx .mx-tab button{white-space:nowrap;padding:10px 14px}.mx .mx-pan .vis{aspect-ratio:3/2}.mx .mx-pan .vis .fmt-ico{width:40%}}
+.legale .parita-doc{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.legale .parita-doc a{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border:1px solid var(--bordo);border-radius:14px;background:#fff;font-weight:600;color:var(--blu);text-decoration:none}
+.legale .parita-doc a::before{content:"PDF";font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--blu);border-radius:6px;padding:3px 6px}
+.legale .parita-doc a:hover{border-color:var(--blu)}
 .lk-sott{color:var(--viola);font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
 .lk-sott:hover{text-decoration-thickness:2.5px}
 .fmt--g{grid-template-columns:repeat(3,1fr)}

@@ -3,7 +3,7 @@
   "use strict";
 
   var riavviaPila = null;
-  var PG = ['home','integrate','ooh','maxi-affissioni','dooh','radiotv','taxiadv','campagne-taxi','simulatore','travel','richiesta','progetti','approfondimenti','contattaci','privacy','cookie'];
+  var PG = ['home','integrate','ooh','maxi-affissioni','dooh','radiotv','taxiadv','campagne-taxi','simulatore','travel','richiesta','progetti','approfondimenti','contattaci','privacy','cookie','parita'];
 
   /* ── pagine separate ──────────────────────────────────────────────────
      Il sito gira in due modi. Come pagina unica (anteprima locale, artifact)
@@ -1603,6 +1603,7 @@
     { t:'Contattaci',       s:'Parliamo del tuo piano di comunicazione',          go:'contattaci', k:'contatti contattaci email telefono preventivo scrivere piano' },
     { t:'Barter',        s:'Copri parte della spesa con i tuoi prodotti',      go:'home',     k:'barter bartering baratto cambio merce compensazione magazzino' },
     { t:'Privacy Policy', s:'Informativa sul trattamento dei dati personali',     go:'privacy', k:'privacy dati personali gdpr legale informativa' },
+    { t:'Politica parità di genere', s:'Pari opportunità e UNI/PdR 125:2022', go:'parita', k:'parità genere pari opportunità uni pdr 125 politica segnalazione comitato guida' },
     { t:'Cookie Policy',  s:'Informazioni sui cookie utilizzati dal sito',        go:'cookie',  k:'cookie preferenze tecnici analitici informativa' }
   ];
   var cmd = document.getElementById('cmd'), cmdVelo = document.getElementById('cmd-velo');

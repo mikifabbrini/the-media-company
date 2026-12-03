@@ -1,0 +1,28 @@
+/* 2/12: riquadro Accedi, proposta B scelta da Michele: foto a tutto riquadro, modulo in vetro, "Bentornato a bordo." */
+html.in-travel .tmc-members-gate.is-login .tmc-member-form{border-top:0;margin-top:0;padding-top:0}
+html.in-travel .tmc-members-gate.is-login .tmc-gate-titolo{font-family:var(--tv-serif);font-weight:400;letter-spacing:-.01em;line-height:1.1;color:#fff}
+html.in-travel .tmc-members-gate.is-login .tmc-gate-sub{margin:8px 0 0;font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.8)}
+.tmc-members-gate .tmc-gate-sub{display:none}.tmc-members-gate.is-login .tmc-gate-sub{display:block}
+
+#tmc-detail:has(.tmc-members-gate.is-login){width:min(620px,calc(100vw - 32px));background:linear-gradient(180deg,rgba(10,14,22,.15),rgba(10,14,22,.55)),url(../../img/travel/accesso-spiaggia-palme.webp) center/cover!important}
+#tmc-detail:has(.tmc-members-gate.is-login) .tmc-dialog-bar{background:none!important;border:0!important}
+#tmc-detail:has(.tmc-members-gate.is-login) .tmc-dialog-body{background:none!important}
+html.in-travel .tmc-members-gate.is-login{background:rgba(20,24,32,.45)!important;-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);border:1px solid rgba(255,255,255,.25)!important;margin:40px auto 30px;max-width:440px}
+html.in-travel .tmc-members-gate.is-login .tmc-gate-icon{display:none}
+html.in-travel .tmc-members-gate.is-login .tmc-gate-titolo{font-size:40px;margin:0}
+html.in-travel .tmc-members-gate.is-login .tmc-member-form{margin-top:22px}
+
+html.in-travel .tmc-members-gate.is-login .tmc-login-switch{min-height:0;margin:16px auto 0;padding:2px 0}
+html.in-travel .tmc-members-gate.is-login .tmc-torna-iscr{margin-top:8px}
+/* 2/12: elementi interni piu' piccoli, piu' aria intorno */
+html.in-travel .tmc-members-gate.is-login{max-width:400px!important;padding:34px 36px 28px!important;margin:44px auto 38px!important}
+html.in-travel .tmc-members-gate.is-login .tmc-gate-titolo{font-size:32px!important}
+html.in-travel .tmc-members-gate.is-login .tmc-gate-sub{font-size:14px!important;margin-top:6px!important}
+html.in-travel .tmc-members-gate.is-login .tmc-member-form{margin-top:24px!important}
+html.in-travel .tmc-members-gate.is-login .tmc-member-form>div{margin-bottom:14px}
+html.in-travel .tmc-members-gate.is-login .tmc-member-form label{font-size:12.5px;font-weight:500;margin-bottom:6px;color:rgba(255,255,255,.85)}
+html.in-travel .tmc-members-gate.is-login .tmc-member-form input{height:42px;font-size:15px;border-radius:11px}
+html.in-travel .tmc-members-gate.is-login .tmc-member-form .b{min-height:44px;height:44px;font-size:14px;margin-top:6px}
+html.in-travel .tmc-members-gate.is-login .tmc-login-switch{font-size:13px;margin-top:14px}
+html.in-travel .tmc-members-gate.is-login .tmc-torna-iscr{margin-top:6px}
+@media(max-width:560px){html.in-travel .tmc-members-gate.is-login{padding:28px 22px 24px!important;margin:24px 14px 24px!important}html.in-travel .tmc-members-gate.is-login .tmc-gate-titolo{font-size:29px!important}}

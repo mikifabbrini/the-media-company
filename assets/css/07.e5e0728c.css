@@ -1,0 +1,64 @@
+/* 2/12: modulo Iscriviti, proposta B scelta da Michele: foto a tutto riquadro, vetro largo, "Benvenuto a bordo.", campi su due colonne, password e conferma */
+.tmc-gate-signup{display:none}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden]))>.tmc-gate-icon,html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden]))>.occhiello,html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden]))>.tmc-gate-iscr,html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden]))>[data-member-enroll],html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden]))>[data-member-signup]{display:none!important}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) .tmc-gate-signup{display:block;text-align:left}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) .tmc-gate-tit-s{font-family:var(--tv-serif);font-weight:400;letter-spacing:-.01em;line-height:1.1;color:#fff;margin:0;font-size:32px}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) .tmc-gate-sub-s{margin:8px 0 0;font-size:14px;line-height:1.5;color:rgba(255,255,255,.82)}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) .tmc-passi-s{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px;font-size:13.5px;line-height:1.4;color:rgba(255,255,255,.88)}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) .tmc-passi-s li{display:flex;gap:10px;align-items:center}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) .tmc-passi-s b{flex:none;width:24px;height:24px;border-radius:50%;background:#fff;color:#111318;display:grid;place-items:center;font-size:12px}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form{border-top:0;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 14px;align-content:start}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>*{grid-column:1/-1}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>p:first-child{display:none}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>div:nth-child(3),html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>div:nth-child(4){grid-column:auto}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>div{margin-bottom:12px}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form label{font-size:12.5px;font-weight:500;margin-bottom:6px;color:rgba(255,255,255,.85)}
+html.in-travel html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form input:not([type=checkbox]){height:42px;font-size:15px;border-radius:11px}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form .tmc-consenso{font-size:13px}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form .b{grid-column:1;min-height:44px;height:44px;font-size:14px;margin-top:4px}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form .tmc-login-switch{grid-column:2;align-self:center;margin:4px 0 0;min-height:0;font-size:13px}
+@media(max-width:680px){html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form{grid-template-columns:1fr}html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>div:nth-child(3),html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>div:nth-child(4),html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form .b,html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form .tmc-login-switch{grid-column:1}html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form .tmc-login-switch{margin-top:12px}}
+
+#tmc-detail:has(#tmc-signup-form:not([hidden])){width:min(920px,calc(100vw - 32px));background:linear-gradient(180deg,rgba(10,14,22,.15),rgba(10,14,22,.55)),url(../../img/travel/accesso-spiaggia-palme.webp) center/cover!important}
+#tmc-detail:has(#tmc-signup-form:not([hidden])) .tmc-dialog-bar{background:none!important;border:0!important}
+#tmc-detail:has(#tmc-signup-form:not([hidden])) .tmc-dialog-body{background:none!important}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])){background:rgba(20,24,32,.45)!important;-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);border:1px solid rgba(255,255,255,.25)!important;max-width:680px!important;margin:30px auto 36px!important;padding:32px 40px 28px!important}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) .tmc-gate-signup{text-align:center;margin-bottom:24px}
+@media(max-width:680px){html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])){padding:26px 20px 22px!important;margin:16px 10px 20px!important}html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) .tmc-gate-tit-s{font-size:29px}}
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>div:nth-child(5),html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>div:nth-child(6){grid-column:auto}
+@media(max-width:680px){html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>div:nth-child(5),html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form>div:nth-child(6){grid-column:1}}
+/* 2/12: privacy e consenso offerte vicini tra loro */
+#tmc-signup-form .tmc-consensi{gap:6px}
+#tmc-signup-form .tmc-consensi .tmc-consenso{margin:0!important}
+/* 2/12: pulsante "Richiedi iscrizione" lungo e con la freccia che scorre, come "Invia la richiesta" nei Contatti del sito TMC */
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form .b.tv-invia-freccia{grid-column:1/-1!important;justify-self:stretch!important;width:100%!important;position:relative;overflow:hidden;border-radius:999px;min-height:52px!important;height:52px!important;font-size:15px!important;transition:background-color .25s ease,color .25s ease}
+.tv-invia-vola{position:absolute;left:7px;top:50%;width:38px;height:38px;margin-top:-19px;display:grid;place-items:center;border-radius:50%;background:#111318;color:#fff;font-size:19px;font-weight:700;line-height:1;opacity:0;pointer-events:none}
+.tv-invia-freccia.parte .tv-invia-vola{animation:tv-invia-vola 1.9s cubic-bezier(.45,0,.35,1) forwards}
+@keyframes tv-invia-vola{0%{left:7px;opacity:0}12%{opacity:1}100%{left:calc(100% - 45px);opacity:1}}
+html.in-travel .tv-invia-freccia.fatto,html.in-travel .tv-invia-freccia.fatto:hover{background:#1b2a4a!important;color:#fff!important;border-color:#1b2a4a!important}
+.tv-invia-freccia.fatto .tv-invia-vola{opacity:0;left:calc(100% - 45px);transition:opacity .25s ease}
+.tv-invia-freccia[aria-busy="true"]{opacity:1;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.tv-invia-freccia.parte .tv-invia-vola{animation:none;opacity:1;left:calc(100% - 45px)}}
+.tv-esito{display:none;grid-column:1/-1;align-items:flex-start;gap:12px;padding:14px 16px;margin:0 0 14px;border-radius:14px;background:rgba(46,160,90,.18);border:1px solid rgba(120,210,150,.45);color:#fff;font-size:14px;line-height:1.5}
+.tv-esito.on{display:flex}
+.tv-esito svg{width:20px;height:20px;flex:none;fill:#7fd69d;margin-top:1px}
+.tv-esito.tv-esito--ko{background:rgba(200,60,50,.2);border-color:rgba(240,140,130,.5)}
+.tv-esito.tv-esito--ko svg{fill:#f0948b}
+/* 2/12: "Sei gia' iscritto? Accedi" sotto "Richiedi iscrizione", entrambi al centro */
+html.in-travel .tmc-members-gate:has(#tmc-signup-form:not([hidden])) #tmc-signup-form .tmc-login-switch{grid-column:1/-1!important;justify-self:center;margin:12px 0 0!important}
+
+/* 2/12: cerchio con le iniziali dell'iscritto, in vetro come "Cerca" (rifatto: il bianco pieno stonava) */
+.tv-utente{position:relative;display:flex;align-items:center}
+.tv-utente[hidden]{display:none!important}
+.tv-avatar{width:44px;height:44px;border-radius:50%;border:0;padding:0;cursor:pointer;display:grid;place-items:center;color:#fff;background:rgba(255,255,255,.14);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:background-color .2s ease,box-shadow .2s ease}
+.tv-avatar:hover,.tv-avatar[aria-expanded="true"]{background:rgba(255,255,255,.26);box-shadow:inset 0 0 0 1px rgba(255,255,255,.7)}
+.tv-avatar:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.tv-iniziali{font-family:var(--tv-serif);font-size:17px;font-weight:400;letter-spacing:.02em;line-height:1;transform:translateY(1px)}
+.tv-utente-menu{position:absolute;right:0;top:calc(100% + 12px);min-width:230px;padding:16px;border-radius:20px;background:rgba(46,50,60,.62);-webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 14px 44px rgba(0,0,0,.28);z-index:50;text-align:left}
+.tv-utente-menu[hidden]{display:none}
+.tv-utente-nome{margin:0 0 12px;font-family:var(--tv-serif);font-size:19px;font-weight:400;color:#fff;line-height:1.2}
+.tv-utente-esci{width:100%;font:inherit;font-size:14px;color:#fff;background:rgba(255,255,255,.12);border:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;cursor:pointer}
+.tv-utente-esci:hover{background:rgba(255,255,255,.22)}
+html:not(.in-travel) .tv-utente{display:none!important}
+/* da iscritto in alto restano solo le iniziali: Accedi e Iscriviti si nascondono davvero */
+.hdr-r [data-member-access][hidden],#menu [data-member-access][hidden],.ft [data-member-access][hidden]{display:none!important}

@@ -1,0 +1,107 @@
+/* Prova 1/12/2026: TMC Travel ti porta ovunque (mappa a due livelli + richiesta) */
+.tv-ovunque .ov-testa{text-align:center;margin-bottom:clamp(24px,3vw,40px);}
+.ov-tit{font-family:var(--tv-serif);font-weight:400;font-size:clamp(34px,3.6vw,52px);letter-spacing:-.015em;margin:0;color:#fff;}
+.ov-sub{font-family:var(--tv-serif);font-style:italic;font-size:clamp(19px,1.7vw,24px);margin:8px 0 0;color:rgba(255,255,255,.85);}
+.ov-g{display:grid;grid-template-columns:2.2fr 1fr;gap:18px;align-items:start;}
+.ov-mappa,.ov-form{background:rgba(46,50,60,.38);-webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);border:1px solid rgba(255,255,255,.16);border-radius:28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 14px 44px rgba(0,0,0,.22);}
+.ov-mappa{padding:14px 14px 18px;}
+.ov-barra{display:flex;align-items:center;gap:14px;min-height:36px;margin-bottom:6px;}
+.ov-indietro{font:inherit;font-size:14px;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 14px;cursor:pointer;}
+.ov-indietro:hover{background:rgba(255,255,255,.22);}
+.ov-dove{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75);}
+.ov-svg-box{position:relative;}
+.ov-svg{display:block;width:100%;height:auto;}
+.ov-carica{position:absolute;inset:0;display:grid;place-items:center;margin:0;color:rgba(255,255,255,.7);font-size:14px;}
+.ov-svg path{fill:#c4c8cf;stroke:#c4c8cf;stroke-width:1;transition:fill .18s,stroke .18s;vector-effect:non-scaling-stroke;}
+.ov-svg.liv-mondo g.ov-cont{cursor:pointer;}
+.ov-svg.liv-mondo g.ov-cont.su path{fill:#ffffff;stroke:#ffffff;}
+.ov-svg.liv-cont g.fuori path{fill:rgba(255,255,255,.07);stroke:rgba(255,255,255,.12);pointer-events:none;}
+.ov-svg.liv-cont g.dentro path{fill:rgba(255,255,255,.24);stroke:rgba(255,255,255,.7);stroke-width:.9;cursor:pointer;}
+.ov-svg.liv-cont g.dentro path:hover{fill:rgba(255,255,255,.55);}
+.ov-svg.liv-cont g.dentro path.scelto{fill:#fff;stroke:#fff;}
+.ov-svg circle{fill:rgba(255,255,255,.35);stroke:#fff;stroke-width:1.5;cursor:pointer;vector-effect:non-scaling-stroke;}
+.ov-svg circle:hover{fill:rgba(255,255,255,.7);}
+.ov-svg circle.scelto{fill:#fff;}
+.ov-svg .ov-etich{font-size:13px;font-weight:600;fill:#fff;pointer-events:none;paint-order:stroke;stroke:rgba(0,0,0,.35);stroke-width:3px;}
+.ov-svg .ov-etich-cont{font-family:inherit;font-size:15px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;fill:#fff;pointer-events:none;paint-order:stroke;stroke:rgba(10,14,22,.45);stroke-width:3px;stroke-linejoin:round;transition:fill .18s;}
+.ov-svg .ov-etich-stato{font-family:inherit;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;fill:#151a24;pointer-events:none;}
+.ov-svg .ov-etich-fuori{font-size:14px;}
+.ov-svg .ov-pill rect{fill:rgba(15,20,30,.82);stroke:rgba(255,255,255,.35);stroke-width:1;vector-effect:non-scaling-stroke;}
+.ov-svg .ov-etich-pill{font-family:inherit;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;fill:#fff;pointer-events:none;}
+.ov-svg .ov-pill{pointer-events:none;}
+.ov-svg .ov-etich-cont.su{fill:#151a24;stroke:none;}
+.ov-svg .ov-etich-mare{font-size:13.5px;}
+.ov-svg .ov-filo{stroke:rgba(255,255,255,.7);stroke-width:1;vector-effect:non-scaling-stroke;}
+.ov-svg.liv-mondo g.ov-cont path{fill:#8a909a;stroke:#8a909a;}
+.ov-svg.liv-mondo g.ov-cont.su path{fill:#ffffff;stroke:#ffffff;}
+@media(max-width:560px){.ov-svg .ov-etich-cont{font-size:22px;letter-spacing:.1em;}.ov-svg .ov-etich-mare,.ov-svg .ov-filo{display:none;}}
+.ov-cont-btn[hidden],.ov-mete[hidden],.ov-eta[hidden],.ov-esito[hidden]{display:none!important;}
+.ov-cont-btn,.ov-mete-g{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+.ov-cont-btn button,.ov-mete-g button{font:inherit;font-size:14px;color:#fff;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:9px 16px;cursor:pointer;}
+.ov-cont-btn button:hover,.ov-mete-g button:hover{background:rgba(255,255,255,.22);}
+.ov-mete-g button.scelto{background:#fff;color:#111318;border-color:#fff;}
+.ov-mete-tit{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.7);margin:16px 0 0;}
+.ov-form{padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:12px 12px;}
+.ov-intro{grid-column:1/-1;margin:0 0 4px;font-size:15px;line-height:1.55;color:rgba(255,255,255,.85);}
+.ov-campo{display:flex;flex-direction:column;gap:6px;min-width:0;border:0;margin:0;padding:0;}
+.ov-campo--largo{grid-column:1/-1;}
+.ov-campo>span,.ov-campo legend,.ov-eta-tit{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.72);padding:0;}
+.ov-form input,.ov-form select,.ov-form textarea{font:inherit;font-size:15px;color:#fff;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:11px 13px;width:100%;box-sizing:border-box;color-scheme:dark;}
+.ov-form input::placeholder,.ov-form textarea::placeholder{color:rgba(255,255,255,.55);}
+.ov-form select option{color:#111318;}
+.ov-form input:focus,.ov-form select:focus,.ov-form textarea:focus{outline:2px solid rgba(255,255,255,.6);outline-offset:1px;}
+.ov-num{display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:4px;}
+.ov-num button{font:inherit;font-size:20px;line-height:1;width:38px;height:38px;border-radius:10px;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;}
+.ov-num output{font-size:17px;color:#fff;}
+.ov-eta{display:grid;grid-template-columns:1fr;gap:8px;margin-top:6px;}
+.ov-campo-bimbi{align-self:start;}
+.ov-eta .ov-campo>span{font-size:12px;}
+.ov-avviso{margin:-4px 0 0;font-size:13.5px;color:#fff;background:rgba(255,255,255,.12);border-radius:10px;padding:8px 10px;}
+.ov-avviso[hidden]{display:none;}
+.ov-eta-tit{grid-column:1/-1;}
+.ov-tratt{flex-direction:row;flex-wrap:wrap;gap:8px;}
+.ov-tratt legend{width:100%;margin-bottom:6px;}
+.ov-tratt label{cursor:pointer;}
+.ov-tratt input{position:absolute;opacity:0;width:1px;height:1px;}
+.ov-tratt span{display:inline-block;font-size:14px;color:#fff;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:9px 15px;}
+.ov-tratt input:checked+span{background:#fff;color:#111318;border-color:#fff;}
+.ov-tratt input:focus-visible+span{outline:2px solid #fff;outline-offset:2px;}
+.ov-invia{grid-column:1/-1;justify-content:center;margin-top:6px;}
+.ov-esito{grid-column:1/-1;margin:0;font-size:14px;line-height:1.5;color:#fff;background:rgba(255,255,255,.12);border-radius:12px;padding:10px 12px;}
+@media(max-width:980px){.ov-g{grid-template-columns:1fr;}}
+@media(max-width:560px){.ov-mappa{padding:14px;border-radius:22px;}.ov-form{grid-template-columns:1fr;padding:18px;border-radius:22px;}.ov-svg .ov-etich-cont{font-size:22px;}}
+
+/* 1/12: "I tuoi personal travel specialist" sotto la mappa, accanto al modulo */
+.ov-sx{min-width:0;}
+.ov-sx .tv-persone-intro{margin:clamp(48px,6vw,96px) 0 0;max-width:640px;}
+.ov-sx .tv-persone-tit{color:#fff;}
+html.in-travel .pg>section.tv-persone{padding-top:clamp(28px,3vw,48px);}
+/* 2/12: mappa e modulo finiscono alla stessa altezza; "I tuoi personal travel specialist" va sotto i Voli, prima di Daniela */
+/* 2/12 (2): istruzione sopra la mappa, piu' spazio a sinistra, modulo compatto: si usa senza scorrere */
+.ov-istruzione{margin:4px 6px 12px;font-size:16px;line-height:1.55;color:rgba(255,255,255,.9);max-width:62ch;}
+.ov-dove{font-weight:600;color:#fff;}
+.ov-mappa .ov-barra{padding-left:6px;}
+@media(min-width:981px){
+ .tv-ovunque .ov-testa{margin-bottom:clamp(16px,1.8vw,26px);}
+ .tv-ovunque .ov-g{grid-template-columns:minmax(0,1.85fr) minmax(380px,1fr);gap:22px;align-items:stretch;}
+ .ov-sx{display:flex;flex-direction:column;}.ov-sx .ov-mappa{flex:1;padding:16px 18px 18px;}
+ .tv-ovunque .ov-form{padding:24px 26px 22px;gap:12px 14px;align-content:start;}
+ .ov-sx .ov-mappa{display:flex;flex-direction:column;}.ov-sx .ov-svg-box{flex:1;display:flex;align-items:center;}.ov-sx .ov-svg-box .ov-svg{width:100%;}
+ .tv-ovunque .ov-form input,.tv-ovunque .ov-form select,.tv-ovunque .ov-form textarea{padding:9px 12px;font-size:14.5px;border-radius:12px;}
+ .tv-ovunque .ov-campo{gap:4px;}
+ .tv-ovunque .ov-num button{width:34px;height:34px;}
+ .tv-ovunque .ov-tratt span{padding:7px 12px;font-size:13.5px;}
+ .tv-ovunque .ov-cont-btn{gap:6px;}.tv-ovunque .ov-cont-btn button{padding:7px 12px;font-size:13px;}
+ .tv-ovunque .ov-form textarea{min-height:0;height:62px;resize:vertical;}
+}
+#tv-persone .tv-persone-intro{margin:0 0 clamp(32px,4vw,56px);max-width:680px;}
+#tv-persone .tv-persone-tit{color:#fff;}
+@media(max-width:980px){.ov-sx{display:contents;}.ov-sx .ov-mappa{order:1;}.ov-form{order:2;}.ov-sx .tv-persone-intro{order:3;margin-top:clamp(40px,8vw,64px);}}
+
+/* 1/12: eta' dei bambini compatta, sotto Bambini: "Bambino 1" e la tendina sulla stessa riga */
+.ov-form .ov-campo{align-self:start;}
+.ov-eta{gap:6px;margin-top:8px;}
+.ov-eta .ov-eta-tit{font-size:11.5px;margin-bottom:2px;}
+.ov-eta label.ov-campo{flex-direction:row;align-items:center;justify-content:space-between;gap:8px;}
+.ov-eta label.ov-campo>span{font-size:12.5px;letter-spacing:.02em;text-transform:none;color:rgba(255,255,255,.85);white-space:nowrap;}
+.ov-eta select{width:auto;min-width:0;flex:1;max-width:62%;padding:7px 10px;font-size:14px;border-radius:10px;}

@@ -1,0 +1,53 @@
+
+html.in-travel{--sup:transparent;--bg:transparent;--bg-2:transparent;--bordo:rgba(255,255,255,.18);--bordo-hi:rgba(255,255,255,.28);--ink:#ffffff;--ink-2:rgba(255,255,255,.80);--ink-3:rgba(255,255,255,.62);--blu:#ffffff;--blu-2:#e9ecf2;--grad:linear-gradient(180deg,rgba(255,255,255,.95),rgba(232,235,240,.92));--sh-blu:0 10px 28px rgba(0,0,0,.25);}
+html.in-travel body{background:#2a2e36;color:#fff;}
+html.in-travel body::before{filter:blur(60px) saturate(1.1) brightness(.55);opacity:1;}
+html.in-travel .b--pri{color:#111318!important;}
+html.in-travel .tmc-product-request{color:#111318!important;}
+html.in-travel .hdr .mark img{filter:brightness(0) invert(1);}
+html.in-travel .mark .mark-tv.colore{display:none;}
+html.in-travel .mark .mark-tv.bianco{display:block;filter:none;}
+html.in-travel .mark .mark-riga{color:#fff;opacity:.55;}
+html.in-travel .nav>a,html.in-travel .vs-accedi{color:#fff;}
+/* 2/12: "La nostra selezione" piu' grande, al centro, nello stesso carattere di "TMC Travel ti porta ovunque" */
+html.in-travel #pg-travel .tmc-head--sel{display:block;text-align:center;margin-bottom:clamp(22px,2.6vw,34px);}
+html.in-travel #pg-travel .tmc-head--sel h2{font-family:var(--tv-serif);font-weight:400;font-size:clamp(40px,4.6vw,66px);letter-spacing:-.015em;line-height:1.05;margin:0;color:#fff;}
+html.in-travel #pg-travel .tmc-head--sel .lead{font-family:var(--tv-serif);font-style:italic;font-size:clamp(20px,1.9vw,27px);margin:10px auto 0;max-width:none;color:rgba(255,255,255,.88);}
+html.in-travel #tmc-travel-catalogo .tmc-toolbar{margin-bottom:10px;}
+html.in-travel #tmc-travel-catalogo .tmc-result-line{margin-bottom:18px;}
+/* 2/12: al passaggio del mouse la voce del menu restava bianco su bianco */
+html.in-travel .nav>a:hover,html.in-travel .nav>a[aria-current="page"],html.in-travel .vs-accedi:hover{background:rgba(255,255,255,.16);color:#fff;}
+/* 2/12: Accedi era solo una parola: ora e' una pillola in vetro come Cerca, con l'omino */
+html.in-travel .vs-accedi{align-items:center;gap:8px;height:44px;padding:0 18px 0 15px;border:0;border-radius:999px;font-size:14.5px;font-weight:500;color:#fff;cursor:pointer;background:rgba(255,255,255,.14);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:background .2s,box-shadow .2s;}
+html.in-travel .vs-accedi svg{width:17px;height:17px;flex:none;}
+html.in-travel .vs-accedi:hover,html.in-travel .vs-accedi:focus-visible{background:rgba(255,255,255,.26);box-shadow:inset 0 0 0 1px rgba(255,255,255,.6);color:#fff;}
+html.in-travel .vs-accedi[hidden]{display:none!important;}
+html.in-travel .cerca-b{color:#fff;background:rgba(255,255,255,.14);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);}
+html.in-travel .burger{background:rgba(255,255,255,.16);}html.in-travel .burger::before,html.in-travel .burger::after{background:#fff;}
+html.in-travel .tmc-toolbar input,html.in-travel .tmc-toolbar select{color:#fff;}
+html.in-travel .tmc-toolbar input::placeholder{color:rgba(255,255,255,.6);}
+html.in-travel .tmc-product-tag{background:rgba(255,255,255,.85);color:#111318;}
+html.in-travel .ft,html.in-travel .ft a,html.in-travel .ft p,html.in-travel .ft h3,html.in-travel .ft h4{color:rgba(255,255,255,.85);}
+html.in-travel .ft img{filter:brightness(0) invert(1);}
+
+html.in-travel body::before{content:"";position:fixed;inset:-12%;z-index:-1;pointer-events:none;background:url(../../img/travel/hero-isolotto.webp) center/cover;}
+html.in-travel #pg-travel .sec,html.in-travel #pg-travel>section,html.in-travel .pg>section.tv-club,html.in-travel .pg>section.tv-persone,html.in-travel .tmc-members,html.in-travel .tmc-voli,html.in-travel .tv-tema-altri,html.in-travel .ft{background:transparent!important;border-color:transparent!important;}
+html.in-travel .tv-club-g>div{padding:24px;border-radius:20px;border-top:0;}
+html.in-travel .tv-passi{border-radius:22px;}
+html.in-travel .tv-riga{padding:22px;border-radius:28px;}
+html.in-travel .tmc-product{border-radius:24px;overflow:hidden;}
+html.in-travel .tmc-product-image{background:transparent;border-bottom:0;}
+html.in-travel .tmc-sumisura .box,html.in-travel .tmc-specialist>*{border-radius:24px;}
+html.in-travel .ft>.wrap,html.in-travel .ft .wrap:first-child{border-radius:28px;padding:32px;}
+html.in-travel .tmc-temi button{border-radius:999px;}
+html.in-travel .tmc-voli-banner{border-radius:28px;}
+html.in-travel .tv-club-g>div,html.in-travel .tv-passi,html.in-travel .tv-riga,html.in-travel .tmc-product,html.in-travel .tmc-sumisura .box,html.in-travel .tmc-members-gate,html.in-travel .ft>.wrap{background:rgba(46,50,60,.38)!important;-webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);border:1px solid rgba(255,255,255,.16)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 14px 44px rgba(0,0,0,.22)!important;}
+html.in-travel .tmc-toolbar input,html.in-travel .tmc-toolbar select,html.in-travel .tmc-temi button[aria-pressed="false"]{background:rgba(255,255,255,.10)!important;-webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%);border:1px solid rgba(255,255,255,.22)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.15)!important;}
+html.in-travel:not(.hdr-sopra) .hdr{background:rgba(36,40,48,.45)!important;-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.12)!important;box-shadow:none!important;}
+html.in-travel .tmc-voli-banner{background:rgba(255,255,255,.08)!important;-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);border:1px solid rgba(255,255,255,.2)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 18px 50px rgba(0,0,0,.25)!important;}
+html.in-travel .vs-gruppo{background:rgba(10,12,16,.45)!important;-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);border:1px solid transparent!important;box-shadow:none!important;}
+html.in-travel .tmc-temi button[aria-pressed="true"]{background:rgba(255,255,255,.92);color:#111318;border-color:transparent;}
+html.in-travel .tmc-temi button{color:#fff;}
+html.in-travel .tv-persona-ruolo,html.in-travel .tv-club-n,html.in-travel .occhiello{color:rgba(255,255,255,.7);}
+html.in-travel .tv-riga-foto em{background:rgba(0,0,0,.35);}
+html.in-travel .tv-passi li b{background:#fff;color:#111318;}

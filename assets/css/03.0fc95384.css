@@ -1,0 +1,25 @@
+
+html.in-travel .tv-hero{display:flex;flex-direction:column;}
+.vf{position:relative;z-index:1;margin-top:auto;text-align:center;padding-bottom:clamp(28px,4vw,56px);display:flex;flex-direction:column;align-items:center;}
+.vf-p{font-size:17px;line-height:1.6;color:#E8EDF8;margin:0;max-width:62ch;}
+.vf-num{margin:26px 0 0;display:inline-flex;align-items:center;gap:18px;padding:12px 26px;border-radius:999px;background:rgba(20,24,32,.35);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.25);font-size:14px;color:#D5DDF0;}
+.vf-num b{font-family:var(--tv-serif);font-weight:400;font-size:22px;color:#fff;margin-right:4px;}
+.vf-num i{width:1px;height:20px;background:rgba(255,255,255,.35);}
+@media(max-width:760px){.vf-num{flex-direction:column;border-radius:18px;gap:6px;}.vf-num i{display:none;}}
+html.in-travel .tv-hero .tv-oriz-su{font-family:var(--tv-serif);font-style:italic;color:#fff;font-size:clamp(26px,3vw,40px);line-height:1.2;margin:14px 0 0;text-align:center;}
+html.in-travel .tv-testo p.tv-oriz{margin-bottom:12px;}
+html.in-travel .tv-testo p:last-child{margin-bottom:0;}
+html.in-travel .tv-numeri small{display:block;margin-top:6px;}
+@media(max-width:760px){html.in-travel .tv-numeri strong{font-size:24px;white-space:nowrap;}html.in-travel .tv-numeri div{padding-right:12px;margin-right:12px;}html.in-travel .tv-numeri small{font-size:11.5px;}html.in-travel .tv-numeri div:nth-child(2) strong{font-size:18px;line-height:26px;}}
+.vf,.vg,.vk{width:100%;align-self:stretch;box-sizing:border-box;}
+
+/* 1/12: titolo e payoff agganciati all'orizzonte della foto (41,2% dell'altezza), su ogni schermo */
+html.in-travel .tv-hero{--orizz:34%;min-height:max(100vh,620px);}
+html.in-travel .tv-hero>img{object-position:50% var(--orizz);}
+html.in-travel .tv-hero>.wrap:not(.vf){position:absolute;inset:0;margin:0 auto;z-index:1;pointer-events:none;}
+html.in-travel .tv-hero>.wrap:not(.vf) .tv-tit{position:absolute;left:0;right:0;bottom:calc(100% - var(--orizz) + clamp(6px,1.2vh,16px));text-align:center;margin:0;}
+html.in-travel .tv-hero .tv-oriz-su{position:absolute;left:0;right:0;top:calc(var(--orizz) - 4px);margin:0;text-align:center;}
+html.in-travel .tv-hero .tv-tit{font-size:min(11vw,17vh)!important;line-height:.95;padding:0;}
+@media(max-width:760px){html.in-travel .tv-hero .tv-tit{font-size:min(18vw,11vh)!important;}}
+html.in-travel .tmc-specialist{grid-template-columns:1fr!important;max-width:760px;margin-left:auto;margin-right:auto;}
+html.in-travel #tmc-travel-sumisura{padding-top:0;}

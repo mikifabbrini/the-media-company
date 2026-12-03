@@ -1,0 +1,429 @@
+
+html.lenis,html.lenis body{height:auto;}
+html.lenis{scroll-behavior:auto !important;}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain;}
+.lenis.lenis-stopped{overflow:hidden;}
+
+/* 2/12: "TMC Travel ti porta ovunque" un po' piu' in alto e piu' grande */
+html.in-travel #pg-travel #tmc-travel-catalogo{padding-bottom:0}
+html.in-travel #pg-travel #tv-ovunque{padding-top:clamp(18px,2.2vw,32px)}
+html.in-travel #pg-travel #tv-ovunque .ov-tit{font-size:clamp(44px,5vw,72px);line-height:1.05}
+html.in-travel #pg-travel #tv-ovunque .ov-sub{font-size:clamp(19px,1.7vw,24px);margin-top:8px}
+
+/* 2/12: eta' dei bambini su due colonne, sotto Adulti e Bambini */
+.tv-ovunque .ov-form .ov-eta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 14px;margin-top:-4px}
+
+/* 2/12: riquadro offerta nella scheda (sconto + frase + pulsante) */
+.tmc-offerta-box{margin-top:22px;padding:18px;border:1px solid rgba(255,255,255,.35);border-radius:18px;background:rgba(255,255,255,.08)}
+.tmc-offerta-riga{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;margin-bottom:16px}
+.tmc-offerta-sconto{display:flex;flex-direction:column;gap:4px}
+.tmc-offerta-sconto span{font-size:12px;letter-spacing:.08em;font-weight:600;text-transform:uppercase;color:rgba(255,255,255,.8);white-space:nowrap}
+.tmc-offerta-sconto strong{font-size:52px;line-height:1;letter-spacing:-.03em;font-weight:650;color:#fff;white-space:nowrap}
+.tmc-offerta-sconto strong.is-testo{font-size:34px;line-height:1.1}
+.tmc-offerta-riga p{margin:0;padding-left:22px;border-left:1px solid rgba(255,255,255,.25);font-size:15px;line-height:1.5;color:rgba(255,255,255,.82)}
+.tmc-offerta-box .tmc-offerta-btn{display:flex;width:100%;justify-content:space-between;align-items:center;padding:15px 20px;font-size:16px;border-radius:14px}
+.tmc-offerta-sito{display:block;text-align:center;margin-top:12px;font-size:13px;color:rgba(255,255,255,.7);text-decoration:underline;text-underline-offset:3px}
+.tmc-offerta-sito:hover{color:#fff}
+@media(max-width:520px){.tmc-offerta-riga{grid-template-columns:1fr;gap:12px}.tmc-offerta-riga p{padding:12px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.25)}}
+
+/* 2/12: modulo di richiesta per gli iscritti */
+.tmc-request-chi{margin:0 0 4px;padding:14px 16px;border:1px solid rgba(255,255,255,.25);border-radius:14px;background:rgba(255,255,255,.06);font-size:15px;line-height:1.5}
+.tmc-request-chi[hidden],#rq-recapiti[hidden],#rq-dest-campo[hidden]{display:none!important}
+.tmc-request-form .rq-lab{display:block;font-size:14px;font-weight:600;margin-bottom:8px}
+.tmc-request-form .rq-lab span{font-weight:400;opacity:.7}
+.tmc-request-form .rq-eta{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 16px;margin-top:0}
+.tmc-request-form .rq-eta[hidden]{display:none}
+.tmc-request-form .rq-eta label.ov-campo{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px}
+.tmc-request-form .rq-eta label.ov-campo>span{flex:0 0 84px;font-size:13px;opacity:.85}
+.tmc-request-form .rq-eta select{flex:1;max-width:none;width:auto;min-width:0}
+.tmc-request-form .rq-solo>.campo{grid-column:1/-1}
+@media(max-width:560px){.tmc-request-form .rq-eta{grid-template-columns:1fr}.tmc-request-form .rq-eta label.ov-campo{grid-column:auto!important;grid-row:auto!important}}
+
+/* 2/12: pulsante "Accedi" dentro l'esito della mappa */
+.ov-esito-entra{font:inherit;font-weight:600;margin-left:6px;padding:4px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.14);color:#fff;cursor:pointer}
+
+/* 2/12: sconto nel riepilogo della richiesta, nel riquadro di vetro come card e schede */
+.tmc-request-sconto{display:flex;flex-direction:column;gap:3px;margin:14px 0 8px;padding:12px 16px 13px;border:1px solid rgba(255,255,255,.35);border-radius:14px;background:rgba(255,255,255,.08)}
+.tmc-request-sconto span{font-size:12px;letter-spacing:.08em;font-weight:600;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.tmc-request-sconto strong{font-size:40px;line-height:1.05;letter-spacing:-.03em;font-weight:650;color:#fff}
+
+/* 2/12 (proposta 3 scelta da Michele): frase in evidenza tra virgolette “ ”, lineetta sotto */
+.tv-riga-testo blockquote.tv-citazione{position:relative;border-left:0;padding:0 0 0 .5em;margin:10px 0 26px;text-indent:-.5em;font-style:italic;font-size:clamp(24px,2.1vw,29px);line-height:1.4;color:#fff;max-width:28ch}
+.tv-riga-testo blockquote.tv-citazione::before{content:"\201C";font-family:var(--tv-serif);font-style:normal;font-size:1.25em;line-height:0;vertical-align:-.12em;color:#C6D3F2}
+.tv-riga-testo blockquote.tv-citazione::after{content:"\201D";font-family:var(--tv-serif);font-style:normal;font-size:1.25em;line-height:0;vertical-align:-.12em;color:#C6D3F2}
+.tv-riga-testo blockquote.tv-citazione+p::before{content:"";display:block;width:48px;height:1px;background:rgba(255,255,255,.4);margin:0 0 20px}
+
+/* 2/12: riga unica sul preventivo in fondo alla scheda (al posto delle frasi ripetute) */
+.tmc-detail-panel .tmc-nota-preventivo{margin-top:22px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2);font-size:14px;opacity:.75}
+
+/* 2/12: "Raccontaci il tuo piano" copiato dalla landing: leggibile sullo sfondo scuro di TMC Travel */
+#tmc-travel-sumisura .invito .b--gh{background:transparent!important;color:#fff!important;border:1px solid rgba(255,255,255,.6)!important}
+#tmc-travel-sumisura .invito .b--gh:hover{background:rgba(255,255,255,.12)!important}
+#tmc-travel-sumisura .mappa-eti{color:#0F1B3D}
+#tmc-travel-sumisura .mappa-eti svg{stroke:#0F1B3D}
+
+/* 2/12: come raggiungerci per lungo (come nella landing) e finestra dell'appuntamento */
+html.in-travel #tmc-travel-sumisura .tmc-specialist{display:block!important;max-width:none!important}
+#tmc-travel-sumisura .tv-sede{background:rgba(46,50,60,.38);border:1px solid rgba(255,255,255,.18);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+#tmc-travel-sumisura .tv-sede .lead{margin-top:14px;max-width:46ch;font-size:16.5px}
+#tmc-travel-sumisura .tv-sede .invito-b{justify-content:flex-start}
+#tmc-travel-sumisura .tv-app-apri{font-size:14px;padding:11px 18px}
+#tmc-travel-sumisura .mappa-eti{color:#0F1B3D}
+#tmc-travel-sumisura .mappa-eti svg{stroke:#0F1B3D}
+.tv-app{width:min(860px,94vw);max-width:94vw;box-sizing:border-box;margin:auto;max-height:92vh;border-radius:22px}
+.tv-app-f{overflow-x:hidden}.tv-app-g>*{min-width:0}
+.tv-app::backdrop{background:rgba(10,12,16,.55)}
+.tv-app-f{padding:clamp(22px,3vw,34px);overflow:auto;max-height:92vh;box-sizing:border-box}
+.tv-app-k{margin:0 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:rgba(255,255,255,.7)}
+.tv-app h2{margin:0;font-size:clamp(24px,2.4vw,30px);color:#fff}
+.tv-app-intro{margin:8px 0 22px;color:rgba(255,255,255,.8);font-size:15px}
+.tv-app-g{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:26px;align-items:start}
+.tv-cal{border:1px solid rgba(255,255,255,.25);border-radius:16px;background:rgba(255,255,255,.06);padding:14px}
+.tv-cal-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.tv-cal-top strong{font-size:16px}
+.tv-cal-top button{width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:18px;cursor:pointer}
+.tv-cal-top button:disabled{opacity:.25;cursor:default}
+.tv-cal-sett,.tv-cal-giorni{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.tv-cal-sett span{font-size:11px;font-weight:600;color:rgba(255,255,255,.55);padding:4px 0}
+.tv-cal-giorni button{aspect-ratio:1;border:0;border-radius:10px;background:transparent;color:#fff;font:inherit;font-size:14px;cursor:pointer}
+.tv-cal-giorni button:not(:disabled):hover{background:rgba(255,255,255,.14)}
+.tv-cal-giorni button:disabled{color:rgba(255,255,255,.22);cursor:default}
+.tv-cal-giorni button.is-on{background:#fff;color:#111318;font-weight:700}
+.tv-app-dx{display:flex;flex-direction:column;gap:14px}
+.tv-app-scelta{margin:0;font-size:15px;color:rgba(255,255,255,.85)}
+.tv-app-fascia{border:0;margin:0;padding:0;display:flex;gap:10px;flex-wrap:wrap}
+.tv-app-fascia legend{font-size:13px;font-weight:600;margin-bottom:8px;padding:0}
+.tv-app-fascia label{cursor:pointer}
+.tv-app-fascia input{position:absolute;opacity:0;pointer-events:none}
+.tv-app-fascia span{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);font-size:14px}
+.tv-app-fascia input:checked+span{background:#fff;color:#111318;font-weight:600}
+.tv-app-fascia input:focus-visible+span{outline:2px solid #C6D3F2;outline-offset:2px}
+.tv-app-chi{margin:0;padding:12px 14px;border:1px solid rgba(255,255,255,.25);border-radius:12px;background:rgba(255,255,255,.06);font-size:14px;line-height:1.5}
+.tv-app-recapiti{display:flex;flex-direction:column;gap:10px}
+.tv-app-recapiti[hidden],.tv-app-chi[hidden]{display:none!important}
+.tv-app-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tv-app-f label>span{display:block;font-size:12.5px;font-weight:600;margin-bottom:5px}
+.tv-app-f label em{font-style:normal;font-weight:400;opacity:.7}
+.tv-app-f input:not([type=radio]):not([type=checkbox]),.tv-app-f textarea{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:14px}
+.tv-app-f textarea{resize:vertical}
+.tv-app-priv{display:flex!important;gap:10px;align-items:flex-start;font-size:13px}
+.tv-app-priv>span{font-weight:400!important;margin:0!important;font-size:13px!important}
+.tv-app-priv a{color:#fff}
+.tv-app-trappola{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+.tv-app-invia{width:100%;justify-content:space-between;display:flex}
+.tv-app-esito{margin:0;font-size:14px;line-height:1.5}
+@media(max-width:700px){.tv-app-g{grid-template-columns:1fr}.tv-app-2{grid-template-columns:1fr}}
+
+/* 2/12: testo e pulsante per lungo fino alla mappa */
+#tmc-travel-sumisura .tv-sede .lead{max-width:none!important}
+#tmc-travel-sumisura .tv-sede .invito-b{display:block}
+#tmc-travel-sumisura .tv-app-apri{display:flex;width:100%;justify-content:space-between;align-items:center;font-size:15px;padding:14px 20px;box-sizing:border-box}
+
+/* 2/12: frase sotto "I tuoi personal travel specialist" per lungo, larga come i riquadri sotto */
+#tv-persone .tv-persone-intro{max-width:none!important;width:100%}
+#tv-persone .tv-persone-intro p{max-width:none!important;width:100%;text-align:justify;text-align-last:left}
+
+/* 2/12: "I tuoi personal travel specialist" grande come "La nostra selezione" */
+html.in-travel #tv-persone .tv-persone-tit{font-family:var(--tv-serif);font-weight:400;font-size:clamp(40px,4.6vw,66px)!important;letter-spacing:-.015em;line-height:1.05;color:#fff}
+
+/* 2/12: piu' spazio tra titolo, frase e riquadri di Daniela e Orlando */
+#tv-persone .tv-persone-intro p{margin-top:30px!important}
+#tv-persone .tv-persone-intro{margin-bottom:clamp(50px,4.6vw,68px)!important}
+
+/* 3/12: pagina Chi siamo di TMC Travel */
+html.in-travel #pg-chi-siamo .tv-chi-hero{padding-bottom:0}
+html.in-travel #pg-chi-siamo .tv-chi-hero h1{color:#fff}
+html.in-travel #pg-chi-siamo .tmc-request-back{color:rgba(255,255,255,.8)}
+
+/* 3/12: titolo "Chi siamo" nel carattere dei titoli di TMC Travel, testo per lungo */
+html.in-travel #pg-chi-siamo .tv-chi-hero h1{font-family:var(--tv-serif);font-weight:400;font-size:clamp(40px,4.6vw,66px);letter-spacing:-.015em;line-height:1.05;margin:14px 0 0}
+#pg-chi-siamo .tv-chi-testo{max-width:none;width:100%;margin:30px 0 0;font-size:17px;line-height:1.7;color:rgba(255,255,255,.88);text-align:justify;text-align-last:left}
+
+/* 3/12: spazio tra il testo di Chi siamo e gli specialist */
+html.in-travel #pg-chi-siamo>section.tv-persone{padding-top:clamp(56px,6vw,90px)}
+
+/* 3/12 (proposta 2 scelta da Michele): cielo piu' scuro in alto, cosi' il titolo bianco si legge sulle nuvole */
+html.in-travel #pg-travel .tv-hero::after{background:linear-gradient(180deg,rgba(8,20,45,.62) 0%,rgba(8,20,45,.38) 22%,rgba(8,20,45,0) 42%,rgba(8,20,45,.62) 75%,rgba(8,20,45,.72) 100%);}
+
+/* 3/12: paragrafo sotto il titolo piu' largo e ordinato; l'ultima frase su una riga sua (solo su schermi larghi) */
+html.in-travel #pg-travel .tv-hero .vf-p{max-width:min(860px,100%);text-wrap:balance}
+@media(max-width:760px){html.in-travel #pg-travel .tv-hero .vf-p br.tv-a-capo{display:none}}
+
+/* 3/12: foto (dalla rivista inLire MAG 9) prima del testo di Chi siamo */
+#pg-chi-siamo .tv-chi-foto{margin:30px 0 0;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+#pg-chi-siamo .tv-chi-foto img{display:block;width:100%;height:auto}
+
+/* 3/12 (proposta 4 scelta da Michele): la foto fa da copertina e "Chi siamo" e' scritto sopra; tolto "Torna a TMC Travel" */
+#pg-chi-siamo .tv-chi-cop{position:relative;margin-top:10px}
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto{margin:0;aspect-ratio:21/9;position:relative}
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto img{height:100%;object-fit:cover;object-position:50% 35%}
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,45,0) 45%,rgba(8,20,45,.75) 100%)}
+html.in-travel #pg-chi-siamo .tv-chi-cop h1{position:absolute;left:clamp(20px,3vw,36px);bottom:clamp(14px,2.2vw,26px);margin:0;z-index:2;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+@media(max-width:760px){#pg-chi-siamo .tv-chi-cop .tv-chi-foto{aspect-ratio:4/3}}
+
+/* 3/12: Chi siamo piu' ordinata. Titolo degli specialist piu' vicino al testo sopra, schede di Daniela e Orlando un po' piu' giu';
+   sul telefono il testo allineato a sinistra (giustificato lasciava buchi tra le parole) */
+html.in-travel #pg-chi-siamo>section.tv-persone{padding-top:clamp(36px,3.4vw,48px)}
+#pg-chi-siamo #tv-persone .tv-persone-intro{margin-bottom:clamp(72px,7vw,100px)!important}
+#pg-chi-siamo .tv-chi-testo{margin-top:34px}
+@media(max-width:760px){#pg-chi-siamo .tv-chi-testo{text-align:left;font-size:16px;line-height:1.65}#pg-chi-siamo p{text-align:left!important}}
+
+/* 3/12: blocco voli prima dell'iscrizione (proposta 8 in vetro): foto a sinistra, testo in un riquadro di vetro a destra */
+#tmc-travel-voli .tmc-head[hidden]{display:none!important}
+.tmc-voli-intro{display:grid;grid-template-columns:1fr 1fr;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.28);box-shadow:0 24px 60px rgba(0,0,0,.28);background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);color:#fff}
+.tmc-voli-intro-foto{position:relative;min-height:460px}
+.tmc-voli-intro-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.tmc-voli-intro-testo{padding:clamp(32px,3.6vw,56px);display:flex;flex-direction:column;justify-content:center}
+.tmc-voli-intro-testo h2{font-family:var(--tv-serif,Georgia,serif);font-weight:400;font-size:clamp(34px,3.4vw,50px);letter-spacing:-.015em;line-height:1.05;margin:10px 0 0;color:#fff}
+.tmc-voli-intro-testo p{font-size:16.5px;line-height:1.7;margin:18px 0 26px;color:rgba(255,255,255,.88)}
+.tmc-voli-intro .tmc-voli-intro-btn{background:#fff;color:#241C55}
+.tmc-voli-intro .tmc-voli-intro-btn:hover{background:#EAEFFE}
+@media(max-width:860px){.tmc-voli-intro{grid-template-columns:1fr}.tmc-voli-intro-foto{min-height:0;aspect-ratio:16/10}}
+
+/* 3/12: blocco voli piu' ordinato: senza la scritta VOLI, colonna del testo piu' larga,
+   l'ultima frase su una riga sua (sui computer); sul telefono va a capo normalmente */
+.tmc-voli-intro{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
+.tmc-voli-intro-testo h2{margin-top:0}
+.tmc-voli-intro-testo p{text-wrap:pretty}
+.tmc-voli-intro-ultima{display:block;margin-top:12px;color:#fff;font-weight:500}
+.tmc-voli-intro-ultima{text-wrap:balance}
+@media(min-width:1180px){.tmc-voli-intro-ultima{white-space:nowrap}}
+@media(max-width:860px){.tmc-voli-intro{grid-template-columns:1fr}}
+
+/* 3/12: bottone del blocco voli (proposta 3): vetro, lungo quanto il testo; al clic l'aeroplanino lo attraversa con la scia */
+.tmc-voli-intro .tmc-voli-intro-btn{position:relative;display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;padding:17px 26px;border-radius:16px;font:inherit;font-weight:600;font-size:16.5px;color:#fff;cursor:pointer;overflow:hidden;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.6);transition:background .2s}
+.tmc-voli-intro .tmc-voli-intro-btn:hover{background:rgba(255,255,255,.24)}
+.tmc-voli-intro .tmc-voli-intro-btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.tmc-voli-intro-btn .tv-aereo{width:20px;height:20px;flex:none;display:block}
+.tmc-voli-intro-btn .tv-aereo svg{width:100%;height:100%;display:block;transform:rotate(90deg)}
+.tmc-voli-intro-btn .tv-viaggio{position:absolute;left:0;top:50%;width:100%;height:20px;margin-top:-10px;pointer-events:none;opacity:0}
+.tmc-voli-intro-btn .tv-viaggio .tv-aereo{position:absolute;left:-24px;top:0}
+.tmc-voli-intro-btn .tv-viaggio i{position:absolute;left:0;top:9px;height:2px;width:0;border-radius:2px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.85))}
+.tmc-voli-intro-btn.vola .tv-viaggio{animation:tvO3 1.1s linear}
+.tmc-voli-intro-btn.vola .tv-viaggio .tv-aereo{animation:tvV3 1.1s cubic-bezier(.45,0,.55,1)}
+.tmc-voli-intro-btn.vola .tv-viaggio i{animation:tvS3 1.1s cubic-bezier(.45,0,.55,1)}
+.tmc-voli-intro-btn.vola .tv-fisso{animation:tvF3 1.1s}
+@keyframes tvO3{0%,100%{opacity:0}5%,90%{opacity:1}}
+@keyframes tvV3{from{left:-24px}to{left:calc(100% + 4px)}}
+@keyframes tvS3{from{width:0}to{width:100%}}
+@keyframes tvF3{0%,100%{opacity:1}10%,85%{opacity:0}}
+
+/* 3/12: pie' di pagina di TMC Travel in un solo riquadro: la riga con copyright e privacy si attacca sotto, separata da una linea sottile */
+html.in-travel .ft>.wrap.ft-g{border-bottom-left-radius:0;border-bottom-right-radius:0;border-bottom:0!important;margin-bottom:0;padding-bottom:36px}
+html.in-travel .ft>.wrap.ft-e{border-top-left-radius:0;border-top-right-radius:0;border-top:0!important;margin-top:0;padding-top:0;position:relative;box-shadow:none!important}
+html.in-travel .ft>.wrap.ft-e::before{content:"";position:absolute;left:32px;right:32px;top:0;height:1px;background:rgba(255,255,255,.18)}
+html.in-travel .ft>.wrap.ft-e>*{margin-top:24px}
+
+/* 3/12: nel riquadro di Accedi e Iscriviti la foto si vede tutta nitida: via la sfocatura della barra in alto */
+#tmc-detail:has(.tmc-members-gate.is-login) .tmc-dialog-bar,#tmc-detail:has(#tmc-signup-form:not([hidden])) .tmc-dialog-bar{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+
+/* 3/12: bordo in basso di Accedi e Iscriviti: la foto si ripeteva per un pixel sotto il bordo (una riga di cielo in fondo). Ora copre anche il bordo e non si ripete */
+#tmc-detail:has(.tmc-members-gate.is-login),#tmc-detail:has(#tmc-signup-form:not([hidden])){background-repeat:no-repeat!important;background-origin:border-box!important;background-clip:border-box!important;overflow-x:hidden}
+
+/* 3/12: blocco voli dopo l'accesso (proposta 4): fascia di vetro piu' chiaro con i due voli a carta d'imbarco */
+.tmc-voli-iscritti .tmc-voli-fascia{grid-column:1/-1;padding:30px clamp(24px,3.2vw,48px) 34px;background:rgba(255,255,255,.16);border-top:1px solid rgba(255,255,255,.3)}
+.tmc-voli-fascia-tit{font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75);margin:0 0 16px}
+.tmc-voli-biglietti{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tmc-voli-biglietto{display:grid;grid-template-columns:1fr auto;border-radius:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);overflow:hidden;color:#fff}
+.tmc-voli-biglietto-t{padding:20px 22px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.tmc-voli-biglietto-logo{background:#fff;border-radius:12px;padding:10px 14px;display:inline-flex;align-items:center;height:52px}
+.tmc-voli-biglietto-logo img{height:30px;width:auto;display:block}
+.tmc-voli-biglietto h3{font-family:var(--tv-serif,Georgia,serif);font-weight:400;font-size:24px;line-height:1.15;color:#fff;margin:0}
+.tmc-voli-biglietto p{font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.85);margin:0}
+.tmc-voli-biglietto-stub{border-left:2px dashed rgba(255,255,255,.4);padding:20px 22px;display:grid;align-content:center;justify-items:center;gap:12px;background:rgba(255,255,255,.08);min-width:150px;text-align:center}
+.tmc-voli-biglietto-sc{display:flex;flex-direction:column;align-items:center;gap:2px;font-weight:600;font-size:11.5px;letter-spacing:.08em;color:#fff}
+.tmc-voli-biglietto-sc strong{font-family:var(--tv-serif,Georgia,serif);font-weight:400;font-size:38px;letter-spacing:0;line-height:1.1}
+.tmc-voli-biglietto-btn{font:inherit;font-weight:600;font-size:14.5px;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:#fff;color:#241C55;border:0;cursor:pointer;white-space:nowrap}
+.tmc-voli-biglietto-btn:hover{background:#eef0f8}
+@media(max-width:1000px){.tmc-voli-biglietti{grid-template-columns:1fr}}
+@media(max-width:520px){.tmc-voli-iscritti .tmc-voli-fascia{padding:24px 16px 26px}.tmc-voli-biglietto{grid-template-columns:minmax(0,1fr)}.tmc-voli-biglietto-t{padding:18px}.tmc-voli-biglietto-stub{min-width:0;padding:16px 18px;border-left:0;border-top:2px dashed rgba(255,255,255,.4);grid-template-columns:auto auto;justify-content:space-between;align-items:center;text-align:left}.tmc-voli-biglietto-sc{align-items:flex-start;font-size:10.5px}.tmc-voli-biglietto-sc strong{font-size:32px}}
+
+/* 3/12: mappa solo per gli iscritti */
+#tv-ovunque[hidden],[data-tv-vai="tv-ovunque"][hidden]{display:none!important}
+
+/* 3/12: blocco iscrizione senza riquadro (proposta 2): vantaggi, foto meta' sfocata e meta' nitida, passi a rotta, pulsante lungo */
+html.in-travel .tv-isc .tv-isc-testa{text-align:center;max-width:740px;margin:0 auto}
+html.in-travel .tv-isc .tv-club-tit{margin:0;font-size:clamp(36px,4vw,56px);line-height:1.05;color:#fff}
+.tv-isc-intro{font-size:17px;line-height:1.6;color:rgba(255,255,255,.88);margin:14px 0 0}
+.tv-isc-vant{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin:clamp(28px,3.4vw,44px) 0 clamp(32px,4vw,48px)}
+.tv-isc-vant>div{display:grid;justify-items:center;text-align:center;gap:10px;align-content:start}
+.tv-isc-vant h3{font-size:17px;font-weight:600;color:#fff;margin:0}
+.tv-isc-vant p{font-size:15px;line-height:1.6;color:rgba(255,255,255,.84);margin:0;max-width:300px}
+.tv-isc-ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3)}
+.tv-isc-ico svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tv-isc-ico--aereo svg{fill:#fff;stroke:none}
+.tv-isc-split{position:relative;max-width:780px;margin:0 auto;border-radius:22px;overflow:hidden;aspect-ratio:16/7;box-shadow:0 24px 60px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.25)}
+.tv-isc-meta{position:absolute;inset:0;background:url(../../img/travel/esempio-seychelles.webp) center/cover}
+.tv-isc-meta--sx{clip-path:inset(0 50% 0 0);filter:blur(7px) brightness(.8);transform:scale(1.04)}
+.tv-isc-meta--dx{clip-path:inset(0 0 0 50%)}
+.tv-isc-linea{position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.4)}
+.tv-isc-linea span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:#fff;color:#241C55;display:grid;place-items:center;font-size:18px}
+.tv-isc-lab{position:absolute;top:14px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#241C55;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.tv-isc-lab--sx{left:16px}.tv-isc-lab--dx{right:16px}
+.tv-isc-et{position:absolute;bottom:16px;width:min(240px,42%);padding:12px 14px;border-radius:14px;background:rgba(10,16,30,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:grid;gap:6px;font-size:13px;color:#fff}
+.tv-isc-et b{font-size:15px}.tv-isc-et--sx{left:16px}.tv-isc-et--dx{right:16px}
+.tv-isc-et i{display:block;height:9px;border-radius:5px;background:rgba(255,255,255,.3)}
+.tv-isc-et em{font-style:normal;justify-self:start;padding:5px 11px;border-radius:999px;background:#fff;color:#241C55;font-weight:600;font-size:12px}
+.tv-isc-sotto{margin:clamp(36px,4vw,52px) auto 0;max-width:900px;display:grid;justify-items:center;gap:28px}
+.tv-isc-tit-p{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75);margin:0 0 -6px}
+.tv-isc-rotta{list-style:none;margin:0;padding:0;width:100%;position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.tv-isc-rotta::before{content:"";position:absolute;left:16.6%;right:16.6%;top:23px;border-top:2px dashed rgba(255,255,255,.45)}
+.tv-isc-rotta li{position:relative;text-align:center;display:grid;justify-items:center;gap:8px;align-content:start}
+.tv-isc-num{width:48px;height:48px;border-radius:50%;background:#fff;color:#241C55;display:grid;place-items:center;font:400 22px var(--tv-serif);box-shadow:0 0 0 7px rgba(255,255,255,.12)}
+.tv-isc-rotta h3{font-size:16.5px;font-weight:600;color:#fff;margin:0}
+.tv-isc-rotta p{font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.84);margin:0;max-width:240px}
+.tv-isc-btn{position:relative;display:flex;width:100%;max-width:780px;align-items:center;justify-content:center;gap:12px;padding:18px 26px;border-radius:16px;font:inherit;font-weight:600;font-size:17px;color:#fff;cursor:pointer;overflow:hidden;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.6);transition:background .2s}
+.tv-isc-btn:hover{background:rgba(255,255,255,.24)}
+.tv-isc-btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.tv-isc-btn .tv-aereo{width:20px;height:20px;flex:none;display:block}
+.tv-isc-btn .tv-aereo svg{width:100%;height:100%;display:block;transform:rotate(90deg)}
+.tv-isc-btn .tv-viaggio{position:absolute;left:0;top:50%;width:100%;height:20px;margin-top:-10px;pointer-events:none;opacity:0}
+.tv-isc-btn .tv-viaggio .tv-aereo{position:absolute;left:-24px;top:0}
+.tv-isc-btn .tv-viaggio i{position:absolute;left:0;top:9px;height:2px;width:0;border-radius:2px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.85))}
+.tv-isc-btn.vola .tv-viaggio{animation:tvO3 1.1s linear}
+.tv-isc-btn.vola .tv-viaggio .tv-aereo{animation:tvV3 1.1s cubic-bezier(.45,0,.55,1)}
+.tv-isc-btn.vola .tv-viaggio i{animation:tvS3 1.1s cubic-bezier(.45,0,.55,1)}
+.tv-isc-btn.vola .tv-fisso{animation:tvF3 1.1s}
+.tv-isc-btn[hidden],.tv-isc-accedi[hidden]{display:none!important}
+.tv-isc-gia{margin:-12px 0 0;font-size:15px;color:rgba(255,255,255,.82)}
+.tv-isc-gia:has(.tv-isc-accedi[hidden]){display:none}
+.tv-isc-accedi{font:inherit;font-weight:600;color:#fff;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@media(max-width:760px){.tv-isc-vant{grid-template-columns:1fr}.tv-isc-split{aspect-ratio:4/3}.tv-isc-et{width:44%;padding:9px 10px;font-size:11.5px;bottom:10px}.tv-isc-et--sx{left:10px}.tv-isc-et--dx{right:10px}.tv-isc-et b{font-size:13px}.tv-isc-et em{font-size:10.5px;padding:4px 8px}.tv-isc-lab{font-size:10px;top:10px;padding:5px 9px}.tv-isc-lab--sx{left:10px}.tv-isc-lab--dx{right:10px}
+ .tv-isc-rotta{grid-template-columns:1fr;gap:22px}.tv-isc-rotta::before{display:none}}
+@media (prefers-reduced-motion:reduce){.tv-isc-btn.vola *{animation:none!important}}
+
+/* 3/12 (seconda passata): titoletto "Perche' iscriverti?", vantaggi piu' in alto con le linee fra le colonne,
+   foto con la linea da trascinare, passi che si accendono da soli come il giro del barter del sito TMC */
+html.in-travel .tv-isc .tv-isc-testa{max-width:900px}
+.tv-isc-vant{margin:clamp(22px,2.6vw,32px) 0 clamp(32px,4vw,48px);gap:0}
+.tv-isc-vant>div{padding:4px clamp(16px,2.4vw,34px)}
+.tv-isc-vant>div+div{border-left:1px solid rgba(255,255,255,.22)}
+.tv-isc-split{max-width:920px;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.tv-isc-meta--sx{clip-path:inset(0 calc(100% - var(--pos)) 0 0);filter:none;transform:none;background:none;overflow:hidden}
+.tv-isc-meta--sx::before{content:"";position:absolute;inset:-14px;background:url(../../img/travel/esempio-seychelles.webp) center/cover;filter:blur(7px) brightness(.8)}
+.tv-isc-meta--dx{clip-path:inset(0 0 0 var(--pos))}
+.tv-isc-linea{left:var(--pos)}
+.tv-isc-linea span{cursor:grab;box-shadow:0 4px 16px rgba(0,0,0,.3);transition:transform .2s}
+.tv-isc-linea span:hover,.tv-isc-split.tira .tv-isc-linea span{transform:translate(-50%,-50%) scale(1.12)}
+.tv-isc-split.tira .tv-isc-linea span{cursor:grabbing}
+.tv-isc-linea span:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.tv-isc-et,.tv-isc-lab{pointer-events:none}
+/* 3/12: la scritta di un lato sparisce quando la linea ci passa sopra */
+.tv-isc-et,.tv-isc-lab{transition:opacity .25s,transform .25s}
+.tv-isc-split .via{opacity:0;transform:translateY(6px)}
+.tv-isc-sotto{max-width:920px}
+.tv-isc-btn{max-width:920px}
+.tv-isc-giro{list-style:none;margin:0;padding:0;width:100%;display:grid;grid-template-columns:1fr 56px 1fr 56px 1fr;align-items:stretch}
+.tv-isc-giro>li{position:relative;display:flex}
+.tv-isc-tappa{display:flex;align-items:center;gap:13px;width:100%;padding:14px 16px;border-radius:16px;text-align:left;cursor:pointer;font:inherit;color:#fff;
+  border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);
+  transition:background-color .45s,border-color .45s,box-shadow .45s,color .45s,transform .45s}
+.tv-isc-tappa:hover{background:rgba(255,255,255,.13)}
+.tv-isc-giro li.qui .tv-isc-tappa{background:#fff;color:#241C55;border-color:transparent;box-shadow:0 16px 34px rgba(0,0,0,.3);transform:translateY(-3px)}
+.tv-isc-tappa .tv-isc-num{width:42px;height:42px;font-size:20px;box-shadow:none;background:rgba(255,255,255,.14);color:#fff;transition:background-color .45s,color .45s;flex:none}
+.tv-isc-giro li.qui .tv-isc-num{background:#241C55;color:#fff}
+.tv-isc-tx b{display:block;font-size:15px;font-weight:700;line-height:1.25}
+.tv-isc-tx span{display:block;margin-top:3px;font-size:13px;line-height:1.4;color:rgba(255,255,255,.8);transition:color .45s}
+.tv-isc-giro li.qui .tv-isc-tx span{color:#4a5068}
+/* il tratto fra un passo e l'altro: si riempie e finisce con la punta della freccia */
+.tv-isc-giunto{align-items:center;justify-content:center}
+.tv-isc-giunto::before{content:"";position:absolute;left:8px;right:12px;top:50%;border-top:2px solid rgba(255,255,255,.25)}
+.tv-isc-giunto::after{content:"";position:absolute;right:10px;top:50%;width:9px;height:9px;margin-top:-5px;border-top:2px solid rgba(255,255,255,.35);border-right:2px solid rgba(255,255,255,.35);transform:rotate(45deg);transition:border-color .5s}
+.tv-isc-giunto i{position:absolute;left:8px;top:50%;height:2px;margin-top:-1px;width:0;background:#fff;transition:width .5s}
+.tv-isc-giunto.passa i{width:calc(100% - 20px)}
+.tv-isc-giunto.passa::after{border-color:#fff}
+@media(max-width:760px){
+  .tv-isc-vant>div{padding:18px 0}
+  .tv-isc-vant>div+div{border-left:0;border-top:1px solid rgba(255,255,255,.22)}
+  .tv-isc-giro{grid-template-columns:1fr}
+  .tv-isc-giunto{height:30px}
+  .tv-isc-giunto::before{left:50%;right:auto;top:4px;bottom:10px;border-top:0;border-left:2px solid rgba(255,255,255,.25)}
+  .tv-isc-giunto::after{right:auto;left:50%;top:auto;bottom:8px;margin:0 0 0 -4px;transform:rotate(135deg)}
+  .tv-isc-giunto i{left:50%;top:4px;margin:0 0 0 -1px;width:2px;height:0;transition:height .5s}
+  .tv-isc-giunto.passa i{width:2px;height:calc(100% - 14px)}
+}
+@media (prefers-reduced-motion:reduce){.tv-isc-tappa,.tv-isc-giunto i{transition:none}}
+
+/* 3/12: menu di TMC Travel con due voci (Chi siamo, Offerte) al centro della barra; blocco iscrizione nascosto agli iscritti */
+@media(min-width:1081px){html.in-travel .hdr-in{position:relative}html.in-travel .nav-tv{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);gap:36px}}
+#tv-club[hidden],[data-tv-vai="tv-club"][hidden]{display:none!important}
+
+/* 3/12 (scelta di Michele: proposta 1): passi "Come ci si iscrive" come linea del tempo,
+   tre cerchi uniti da una linea che si riempie di bianco man mano che si accendono */
+#tv-club .tv-isc-giro{grid-template-columns:1fr 1fr 1fr;position:relative}
+#tv-club .tv-isc-giunto{display:none}
+#tv-club .tv-isc-giro::before,#tv-club .tv-isc-giro::after{content:"";position:absolute;left:calc(100%/6);top:26px;height:2px}
+#tv-club .tv-isc-giro::before{right:calc(100%/6);background:rgba(255,255,255,.25)}
+#tv-club .tv-isc-giro::after{width:0;background:#fff;transition:width .6s ease}
+#tv-club .tv-isc-giro:has(>li:nth-child(3).qui)::after{width:calc(100%/3)}
+#tv-club .tv-isc-giro:has(>li:nth-child(5).qui)::after{width:calc(200%/3)}
+#tv-club .tv-isc-tappa{flex-direction:column;align-items:center;text-align:center;gap:12px;background:none;border:0;box-shadow:none;transform:none;color:#fff;padding:0 12px}
+#tv-club .tv-isc-num{width:54px;height:54px;font-size:22px;background:#2a4d63;border:2px solid rgba(255,255,255,.45);color:#fff;position:relative;z-index:1;transition:background-color .45s,color .45s,border-color .45s,box-shadow .45s}
+#tv-club li.qui .tv-isc-num{background:#fff;color:#241C55;border-color:#fff;box-shadow:0 0 0 8px rgba(255,255,255,.15)}
+#tv-club .tv-isc-tx{transition:opacity .45s}
+#tv-club .tv-isc-tx b{font-size:16.5px}
+#tv-club .tv-isc-tx span{font-size:14.5px;color:rgba(255,255,255,.78);max-width:240px;margin:6px auto 0}
+#tv-club li:not(.qui) .tv-isc-tx{opacity:.7}
+#tv-club .tv-isc-tappa:hover .tv-isc-tx{opacity:1}
+@media(max-width:760px){
+  #tv-club .tv-isc-giro{grid-template-columns:1fr;gap:26px}
+  #tv-club .tv-isc-giro::before,#tv-club .tv-isc-giro::after{left:26px;top:27px;width:2px;height:auto}
+  #tv-club .tv-isc-giro::before{right:auto;bottom:27px}
+  #tv-club .tv-isc-giro::after{height:0;bottom:auto;transition:height .6s ease}
+  #tv-club .tv-isc-giro:has(>li:nth-child(3).qui)::after{width:2px;height:calc(50% - 27px)}
+  #tv-club .tv-isc-giro:has(>li:nth-child(5).qui)::after{width:2px;height:calc(100% - 54px)}
+  #tv-club .tv-isc-tappa{flex-direction:row;align-items:center;text-align:left;gap:16px;padding:0}
+  #tv-club .tv-isc-tx span{margin:4px 0 0}
+}
+@media (prefers-reduced-motion:reduce){#tv-club .tv-isc-giro::after,#tv-club .tv-isc-num{transition:none}}
+
+/* 3/12 (Michele): "La nostra selezione" un po' piu' vicina a "Sei gia' iscritto? Accedi" (solo quando il blocco iscrizione si vede) */
+html.in-travel #tv-club:not([hidden])+#tmc-travel-catalogo{padding-top:4px}
+
+/* 3/12 (Michele): Chi siamo con la foto a fascia larga in alto e il titolo "Chi siamo" sotto la foto, non sopra */
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto{aspect-ratio:21/10}
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto img{object-position:45% 30%}
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto::after{display:none}
+html.in-travel #pg-chi-siamo .tv-chi-cop h1{position:static;margin:clamp(26px,3vw,40px) 0 0;text-shadow:none}
+#pg-chi-siamo .tv-chi-testo{margin-top:18px}
+@media(max-width:760px){#pg-chi-siamo .tv-chi-cop .tv-chi-foto{aspect-ratio:16/10}}
+/* 3/12 (Michele): Daniela piu' attaccata al paragrafo "I tuoi personal travel specialist" */
+#pg-chi-siamo #tv-persone .tv-persone-intro{margin-bottom:26px!important}
+
+/* 3/12 (scelta di Michele: proposta 2): Chi siamo con la foto a tutta larghezza, attaccata sotto il menu,
+   che si scioglie piano nello sfondo; "Chi siamo" grande sopra la sfumatura */
+#pg-chi-siamo{overflow-x:clip}
+html.in-travel #pg-chi-siamo .tv-chi-hero{padding-top:0}
+#pg-chi-siamo .tv-chi-cop{margin-top:0}
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto{width:100vw;margin:0 0 0 calc(50% - 50vw);border-radius:0;box-shadow:none;aspect-ratio:auto;height:clamp(440px,76vh,820px);
+  -webkit-mask:linear-gradient(180deg,#000 0,#000 50%,rgba(0,0,0,.9) 60%,rgba(0,0,0,.62) 72%,rgba(0,0,0,.3) 84%,rgba(0,0,0,.08) 94%,transparent 100%);
+          mask:linear-gradient(180deg,#000 0,#000 50%,rgba(0,0,0,.9) 60%,rgba(0,0,0,.62) 72%,rgba(0,0,0,.3) 84%,rgba(0,0,0,.08) 94%,transparent 100%)}
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto img{object-position:45% 26%}
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto::after{display:block;content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,24,44,0) 45%,rgba(10,24,44,.35) 80%,rgba(10,24,44,.5) 100%)}
+html.in-travel #pg-chi-siamo .tv-chi-cop h1{position:relative;z-index:2;margin:calc(-1 * clamp(80px,8.2vw,124px)) 0 0;font-size:clamp(52px,6.4vw,92px);text-shadow:0 4px 28px rgba(0,0,0,.35)}
+#pg-chi-siamo .tv-chi-testo{margin-top:clamp(18px,2vw,26px)}
+@media(max-width:760px){
+  #pg-chi-siamo .tv-chi-cop .tv-chi-foto{height:64vh;min-height:380px}
+  #pg-chi-siamo .tv-chi-cop .tv-chi-foto img{object-position:39% 30%}
+  html.in-travel #pg-chi-siamo .tv-chi-cop h1{margin-top:-64px;font-size:48px}
+}
+
+/* 3/12 (Michele): si deve vedere di piu' il computer e il viso di chi e' seduto: la sfumatura parte piu' in basso */
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto{height:clamp(480px,84vh,900px);
+  -webkit-mask:linear-gradient(180deg,#000 0,#000 70%,rgba(0,0,0,.82) 78%,rgba(0,0,0,.5) 86%,rgba(0,0,0,.2) 93%,transparent 100%);
+          mask:linear-gradient(180deg,#000 0,#000 70%,rgba(0,0,0,.82) 78%,rgba(0,0,0,.5) 86%,rgba(0,0,0,.2) 93%,transparent 100%)}
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto img{object-position:45% 48%}
+#pg-chi-siamo .tv-chi-cop .tv-chi-foto::after{background:linear-gradient(180deg,rgba(10,24,44,0) 62%,rgba(10,24,44,.3) 85%,rgba(10,24,44,.5) 100%)}
+@media(max-width:760px){
+  #pg-chi-siamo .tv-chi-cop .tv-chi-foto{height:70vh;min-height:420px}
+  #pg-chi-siamo .tv-chi-cop .tv-chi-foto img{object-position:39% 50%}
+}
+
+/* 3/12 (Michele): titolo "Chi siamo" e testo sotto partono piu' a sinistra e si allargano; i personal travel specialist restano come sono */
+@media(min-width:761px){
+  html.in-travel #pg-chi-siamo .tv-chi-cop h1{left:0;margin-left:calc(-1 * clamp(20px,4.5vw - 24px,48px))}
+  #pg-chi-siamo .tv-chi-testo{margin-left:calc(-1 * clamp(20px,4.5vw - 24px,48px));margin-right:calc(-1 * clamp(20px,4.5vw - 24px,48px));max-width:none;width:auto}
+}
+@media(max-width:760px){
+  html.in-travel #pg-chi-siamo .tv-chi-cop h1{left:0}
+}

@@ -266,8 +266,37 @@
       <div class="tv-chi-cop">
         <figure class="tv-chi-foto"><img src="img/travel/chi-siamo-fondatori.webp" width="1630" height="1062" alt="Andrea Fabbrini con un collega nell'ufficio di The Media Company" decoding="async"></figure>
         <h1 class="big" id="tv-chi-siamo-tit" tabindex="-1">Chi siamo</h1>
+        <button type="button" class="tv-chi-giu" aria-label="Scorri per conoscerci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span>Scorri per conoscerci</span></button>
       </div>
-      <p class="tv-chi-testo">TMC Travel è una agenzia di viaggi e tour operator che opera nel settore del turismo da 25 anni proponendo viaggi e soggiorni dal business travel ai viaggi leisure creando itinerari su misura, costruiti intorno ai desideri dei viaggiatori e al loro modo di vivere il mondo. Grazie al nostro Know how, alla passione e alla dedizione, facciamo vivere le migliori destinazioni trasformando ogni viaggio in una esperienza autentica e indimenticabile che, grazie ai nostri privilegiati accordi con compagnie aeree, catene alberghiere e con i nostri tour operator partners, siamo in grado di proporre a tariffe e quote riservate tra le più basse del mercato turistico mantenendo al contempo servizi di alto livello.</p>
+      <div class="tv-chi-lead"><p class="tv-chi-l1">TMC Travel è una agenzia di viaggi e tour operator che opera nel settore del turismo dal 2014 proponendo viaggi e soggiorni dal business travel ai viaggi leisure creando itinerari su misura, costruiti intorno ai desideri dei viaggiatori e al loro modo di vivere il mondo.</p><p class="tv-chi-l2">Grazie al nostro Know how, alla passione e alla dedizione, facciamo vivere le migliori destinazioni trasformando ogni viaggio in una esperienza autentica e indimenticabile che, grazie ai nostri privilegiati accordi con compagnie aeree, catene alberghiere e con i nostri tour operator partners, siamo in grado di proporre a tariffe e quote riservate tra le più basse del mercato turistico mantenendo al contempo servizi di alto livello.</p></div>
+      <!-- 4/12: la nostra storia (proposta 3 "il passaggio" scelta da Michele): 2001 con il video delle affissioni, 2014 con i viaggi, poi l'invito al club. 2001, 2014 e Tu si possono cliccare -->
+      <div class="tv-storia" id="tv-storia" aria-label="La nostra storia">
+        <div class="tv-storia-sx">
+          <div class="tv-storia-scena" aria-hidden="true">
+            <div class="tv-storia-cifra tv-storia-c01" data-anno="2001"><video src="img/travel/storia-affissioni.mp4" muted loop playsinline preload="metadata"></video></div>
+            <div class="tv-storia-cifra tv-storia-c14" data-anno="2014"><div class="tv-storia-foto"><img src="img/travel/hero-isolotto.webp" alt="" loading="lazy" decoding="async"><img src="img/travel/accesso-spiaggia-palme.webp" alt="" loading="lazy" decoding="async"><img src="img/travel/esempio-seychelles.webp" alt="" loading="lazy" decoding="async"></div></div>
+            <svg class="tv-storia-bordo tv-storia-o01" viewBox="0 0 460 190" preserveAspectRatio="none"><text x="230" y="160" text-anchor="middle">2001</text></svg>
+            <svg class="tv-storia-bordo tv-storia-o14" viewBox="0 0 460 190" preserveAspectRatio="none"><text x="230" y="160" text-anchor="middle">2014</text></svg>
+          </div>
+          <div class="tv-storia-linea"><i></i>
+            <button type="button" class="tv-storia-tappa" data-fase="0" aria-pressed="true"><b></b><span>2001</span></button>
+            <button type="button" class="tv-storia-tappa" data-fase="1" aria-pressed="false"><b></b><span>2014</span></button>
+            <button type="button" class="tv-storia-tappa" data-fase="2" aria-pressed="false"><b></b><span>Tu</span></button>
+          </div>
+        </div>
+        <div class="tv-storia-dx" aria-live="polite">
+          <div class="tv-storia-blocco on" data-fase="0"><img class="tv-storia-logo-tmc" src="img/logo-tmc-header.png" alt="The Media Company" width="719" height="180"><h3>Nasce The Media Company</h3><p>La nostra agenzia di comunicazione specializzata nel media planning e buying a Roma.</p></div>
+          <div class="tv-storia-blocco" data-fase="1"><img class="tv-storia-logo-tv" src="img/brand/travel/tmc-travel-bianco-stretto.svg" alt="TMC Travel" width="495" height="134"><h3>Nasce TMC Travel</h3><p>La nostra agenzia di viaggi e tour operator.</p></div>
+          <div class="tv-storia-blocco tv-storia-invito" data-fase="2"><span class="tv-storia-occh">Il prossimo capitolo è il tuo</span><div class="tv-storia-ospite"><h3>Entra a far parte del nostro club</h3><div class="tv-storia-bottoni"><button type="button" class="tv-storia-btn tv-storia-btn--pieno" data-member-access>Iscriviti</button><button type="button" class="tv-storia-btn" data-member-access data-member-login>Accedi</button></div></div><div class="tv-storia-dentro" data-member-status hidden><h3><a class="tv-storia-link" href="#tmc-travel-catalogo">Scopri ora tutte le nostre offerte dedicate.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg></a></h3></div></div>
+        </div>
+      </div>
+      <!-- 4/12: welfare aziendali (impaginazione 2 scelta da Michele): scheda di vetro, testo a sinistra, loghi a colori cliccabili a destra -->
+      <section class="tv-welfare" id="tv-welfare" aria-labelledby="tv-welfare-tit">
+        <div class="tv-welfare-testo"><h2 id="tv-welfare-tit">Welfare aziendali</h2><p>Collaboriamo con i principali operatori di welfare aziendale in Italia: ePassi, Pellegrini, Edenred e Antea. I dipendenti delle aziende che aderiscono a queste piattaforme possono utilizzare il proprio credito welfare per pagare il viaggio. Lavoriamo anche con il dopolavoro aziendale del Ministero degli Affari Esteri e del Garante per la protezione dei dati personali.</p></div>
+        <ul class="tv-welfare-loghi"><li><a href="https://epassi.it/" target="_blank" rel="noopener" aria-label="ePassi, apre il sito in una nuova scheda"><img class="wl-epassi" src="img/travel/welfare/epassi.svg" width="1370" height="332" alt="ePassi" decoding="async"></a></li><li><a href="https://www.gruppopellegrini.it/servizi/welfare-solutions/" target="_blank" rel="noopener" aria-label="Pellegrini, apre il sito in una nuova scheda"><img class="wl-pellegrini" src="img/travel/welfare/pellegrini.png" width="1181" height="240" alt="Pellegrini" decoding="async"></a></li><li><a href="https://www.edenred.it/prodotti/welfare-aziendale/" target="_blank" rel="noopener" aria-label="Edenred, apre il sito in una nuova scheda"><img class="wl-edenred" src="img/travel/welfare/edenred.svg" width="100" height="61" alt="Edenred" decoding="async"></a></li><li><a href="https://www.antea.net/" target="_blank" rel="noopener" aria-label="Antea, apre il sito in una nuova scheda"><img class="wl-antea-logo" src="img/travel/welfare/antea.webp" width="1459" height="296" alt="Antea" decoding="async"></a></li></ul>
+      </section>
+      <!-- 4/12: loghi dei clienti del turismo presi dalla striscia del sito The Media Company, in bianco, che scorrono -->
+      <div class="tv-chi-loghi"><span class="tv-chi-loghi-tit">I nostri partner</span><div class="tv-chi-rullo"><div class="tv-chi-pista"><ul><li><img src="img/travel/loghi-bianchi/turkish-airlines.png" width="318" height="87" alt="Turkish Airlines" decoding="async"></li><li><img src="img/travel/loghi-bianchi/ita-airways.png" width="958" height="400" alt="ITA Airways" decoding="async"></li><li><img src="img/travel/loghi-bianchi/aeroitalia.png" width="312" height="78" alt="Aeroitalia" decoding="async"></li><li><img src="img/travel/loghi-bianchi/alpitour.png" width="1000" height="173" alt="Alpitour" decoding="async"></li><li><img src="img/travel/loghi-bianchi/turisanda.png" width="804" height="125" alt="Turisanda" decoding="async"></li><li><img src="img/travel/loghi-bianchi/msc-crociere.png" width="470" height="169" alt="MSC Crociere" decoding="async"></li><li><img src="img/travel/loghi-bianchi/lufthansa.png" width="325" height="79" alt="Lufthansa" decoding="async"></li><li><img src="img/travel/loghi-bianchi/air-france-klm.png" width="1000" height="116" alt="Air France KLM" decoding="async"></li><li><img src="img/travel/loghi-bianchi/delta.png" width="360" height="58" alt="Delta Air Lines" decoding="async"></li><li><img src="img/travel/loghi-bianchi/italo.png" width="359" height="90" alt="Italo" decoding="async"></li><li><img src="img/travel/loghi-bianchi/forte-village.png" width="502" height="116" alt="Forte Village" decoding="async"></li><li><img src="img/travel/loghi-bianchi/eden-viaggi.png" width="1000" height="158" alt="Eden Viaggi" decoding="async"></li><li><img src="img/travel/loghi-bianchi/valtur.png" width="337" height="89" alt="Valtur" decoding="async"></li><li><img src="img/travel/loghi-bianchi/bravo-club.png" width="289" height="320" alt="Bravo Club" decoding="async"></li><li><img src="img/travel/loghi-bianchi/explora-journeys.png" width="390" height="317" alt="Explora Journeys" decoding="async"></li><li><img src="img/travel/loghi-bianchi/tap-air-portugal.png" width="330" height="190" alt="TAP Air Portugal" decoding="async"></li><li><img src="img/travel/loghi-bianchi/thai-airways.png" width="336" height="104" alt="Thai Airways" decoding="async"></li><li><img src="img/travel/loghi-bianchi/eva-air.png" width="540" height="123" alt="EVA Air" decoding="async"></li><li><img src="img/travel/loghi-bianchi/brussels-airlines.png" width="342" height="140" alt="Brussels Airlines" decoding="async"></li><li><img src="img/travel/loghi-bianchi/vueling.png" width="239" height="78" alt="Vueling" decoding="async"></li><li><img src="img/travel/loghi-bianchi/wizz-air.png" width="356" height="166" alt="Wizz Air" decoding="async"></li><li><img src="img/travel/loghi-bianchi/nicolaus.png" width="400" height="127" alt="Nicolaus" decoding="async"></li><li><img src="img/travel/loghi-bianchi/delphina-hotels-resorts.png" width="1000" height="509" alt="Delphina Hotels & Resorts" decoding="async"></li><li><img src="img/travel/loghi-bianchi/borgobrufa-spa-resort.png" width="346" height="163" alt="Borgobrufa SPA Resort" decoding="async"></li><li><img src="img/travel/loghi-bianchi/viaggi-dellelefante.png" width="340" height="105" alt="Viaggi dell'Elefante" decoding="async"></li><li><img src="img/travel/loghi-bianchi/italian-hospitality-collection.png" width="551" height="186" alt="Italian Hospitality Collection" decoding="async"></li><li><img src="img/travel/loghi-bianchi/palazzo-ripetta.png" width="299" height="150" alt="Palazzo Ripetta" decoding="async"></li><li><img src="img/travel/loghi-bianchi/vivosa-apulia-resort.png" width="388" height="147" alt="Vivosa Apulia Resort" decoding="async"></li><li><img src="img/travel/loghi-bianchi/seychelles.png" width="300" height="222" alt="Seychelles" decoding="async"></li><li><img src="img/travel/loghi-bianchi/love-the-philippines.png" width="119" height="52" alt="Love the Philippines" decoding="async"></li><li><img src="img/travel/loghi-bianchi/department-of-tourism-philippines.png" width="84" height="84" alt="Department of Tourism Philippines" decoding="async"></li></ul><ul aria-hidden="true"><li><img src="img/travel/loghi-bianchi/turkish-airlines.png" width="318" height="87" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/ita-airways.png" width="958" height="400" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/aeroitalia.png" width="312" height="78" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/alpitour.png" width="1000" height="173" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/turisanda.png" width="804" height="125" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/msc-crociere.png" width="470" height="169" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/lufthansa.png" width="325" height="79" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/air-france-klm.png" width="1000" height="116" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/delta.png" width="360" height="58" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/italo.png" width="359" height="90" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/forte-village.png" width="502" height="116" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/eden-viaggi.png" width="1000" height="158" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/valtur.png" width="337" height="89" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/bravo-club.png" width="289" height="320" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/explora-journeys.png" width="390" height="317" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/tap-air-portugal.png" width="330" height="190" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/thai-airways.png" width="336" height="104" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/eva-air.png" width="540" height="123" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/brussels-airlines.png" width="342" height="140" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/vueling.png" width="239" height="78" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/wizz-air.png" width="356" height="166" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/nicolaus.png" width="400" height="127" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/delphina-hotels-resorts.png" width="1000" height="509" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/borgobrufa-spa-resort.png" width="346" height="163" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/viaggi-dellelefante.png" width="340" height="105" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/italian-hospitality-collection.png" width="551" height="186" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/palazzo-ripetta.png" width="299" height="150" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/vivosa-apulia-resort.png" width="388" height="147" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/seychelles.png" width="300" height="222" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/love-the-philippines.png" width="119" height="52" alt="" decoding="async"></li><li><img src="img/travel/loghi-bianchi/department-of-tourism-philippines.png" width="84" height="84" alt="" decoding="async"></li></ul></div></div></div>
     </div>
   </div>
  <section class="sec tv-persone" id="tv-persone" aria-labelledby="tv-persone-tit"><div class="wrap">
@@ -276,7 +305,7 @@
       <p>Daniela e Orlando ascoltano cosa hai in mente, scelgono con te la proposta giusta e ti seguono fino alla prenotazione. Costruiscono l'itinerario sulle tue date e sul tuo budget, anche complesso, e lo prenotano senza sorprese. La soluzione la troviamo insieme.</p>
     </div>
   <article class="tv-riga">
-    <div class="tv-riga-foto" aria-hidden="true"><span>D</span><em>Foto in arrivo</em></div>
+    <div class="tv-riga-foto tv-riga-foto--vera"><img src="img/travel/daniela.webp" width="1920" height="1280" alt="Daniela, direttore tecnico di TMC Travel, davanti a una mappa del mondo" loading="lazy" decoding="async"></div>
     <div class="tv-riga-testo">
       <p class="tv-persona-ruolo">Direttore tecnico di TMC Travel</p>
       <h3>Daniela</h3>
@@ -285,7 +314,7 @@
     </div>
   </article>
   <article class="tv-riga tv-riga--inv">
-    <div class="tv-riga-foto tv-riga-foto--2" aria-hidden="true"><span>O</span><em>Foto in arrivo</em></div>
+    <div class="tv-riga-foto tv-riga-foto--2 tv-riga-foto--vera"><img src="img/travel/orlando.webp" width="1920" height="1280" alt="Orlando, travel barter specialist di TMC Travel, con il modellino di un aereo davanti a una mappa del mondo" loading="lazy" decoding="async"></div>
     <div class="tv-riga-testo">
       <p class="tv-persona-ruolo">Travel Barter Specialist</p>
       <h3>Orlando</h3>
@@ -317,7 +346,56 @@
 
 </main>
 
-<footer class="ft">
+<!-- 4/12: piè di pagina di The Media Company (uguale al sito pubblicato), visibile solo fuori da TMC Travel -->
+<footer class="ft ft-tmc">
+  <div class="wrap ft-g">
+    <div>
+      <img src="img/logo-tmc.png" alt="The Media Company" width="314" height="72" style="height:38px;width:auto;margin-bottom:16px" loading="lazy" decoding="async">
+      <p class="dim" style="font-size:16px;max-width:34ch">
+        Agenzia di Media Planning e Buying con sede a Roma. Pianifichiamo campagne in Italia e all&rsquo;estero e scegliamo per ogni cliente la combinazione di mezzi pi&ugrave; efficace, dalla strada agli schermi digitali, dalla radio alla carta stampata.
+      </p>
+    </div>
+    <div>
+      <h5>Servizi</h5>
+      <div class="ft-l">
+        <a href="campagne-cross-mediali/" data-go="integrate">Campagne cross-mediali</a>
+        <a href="pubblicita-dinamica/" data-go="taxiadv">Pubblicità dinamica</a>
+        <a href="ooh-dooh/" data-go="ooh">OOH &amp; DOOH</a>
+        <a class="voce-figlia" href="maxi-affissioni/" data-go="maxi-affissioni">Maxi affissioni</a>
+        <a class="voce-figlia" href="dooh-maxi-led/" data-go="dooh">DOOH e maxi LED</a>
+        <a class="voce-figlia" href="grandi-stazioni-metro/" data-go="stazioni">Grandi Stazioni e metro</a>
+        <a href="campagne-radio-tv/" data-go="radiotv">Campagne radio, TV e stampa</a>
+        <a class="voce-extra" href="simulatore/" data-go="simulatore">Prova il simulatore</a>
+      </div>
+    </div>
+    <div>
+      <h5>Azienda</h5>
+      <div class="ft-l">
+      <a href="tmc-travel/" data-go="travel">TMC Travel</a>
+        <a href="progetti/" data-go="progetti">Progetti</a>
+        <a href="approfondimenti/" data-go="approfondimenti">Approfondimenti</a>
+        <a href="contatti/" data-go="contattaci">Contattaci</a>
+      </div>
+    </div>
+    <div>
+      <h5>Dove siamo</h5>
+      <div class="ft-l">
+        <span>The Media Company Store S.r.l.<br>Viale di Villa Grazioli 1<br>00198 Roma</span>
+        <a href="mailto:segreteria@themediacompany.it">segreteria@themediacompany.it</a>
+        <a href="tel:+390685304600">+39 06 85 304 600</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap ft-e">
+    <span>&copy; 2026 The Media Company Store S.r.l. &middot; C.F. / P. IVA 09791811004</span>
+    <span style="display:flex;gap:22px">
+      <a href="privacy-policy/" data-go="privacy">Privacy Policy</a>
+      <a href="cookie-policy/" data-go="cookie">Cookie Policy</a>
+      <a href="img/servizi-3d/CREDITS.txt" target="_blank" rel="noopener">Crediti 3D</a>
+    </span>
+  </div>
+</footer>
+<footer class="ft ft-tv">
   <div class="wrap ft-g">
     <div>
       <img src="img/brand/travel/tmc-travel-bianco-stretto.svg" alt="TMC Travel" width="495" height="134" style="height:40px;width:auto;margin-bottom:16px" loading="lazy" decoding="async">
@@ -379,7 +457,7 @@
      I file stanno in img/lib/ (GSAP 3.12.5, Lenis 1.1.13). Se non si
      caricano, o se chi visita ha chiesto meno movimento, il sito resta
      com'era: niente si nasconde. -->
-<link rel="stylesheet" href="assets/css/10.acb5838d.css">
+<link rel="stylesheet" href="assets/css/10.cd363184.css">
 <script src="img/lib/gsap.min.js"></script>
 <script src="img/lib/ScrollTrigger.min.js"></script>
 <script src="img/lib/lenis.min.js"></script>
@@ -424,5 +502,7 @@
 <script src="assets/js/13.88ee7dee.js"></script>
 <script src="assets/js/14.24f5e3c2.js"></script>
 <script src="assets/js/15.2f889094.js"></script>
+<script src="assets/js/16.1f23fe99.js"></script>
+<script src="assets/js/17.02389e16.js"></script>
 </body>
 </html>

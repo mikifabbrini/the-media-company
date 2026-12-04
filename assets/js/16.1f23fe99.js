@@ -1,0 +1,2 @@
+/* 4/12: la freccia di Chi siamo porta giù al testo */
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.tv-chi-giu');if(!b)return;var t=document.querySelector('#pg-chi-siamo .tv-chi-lead');if(t){var y=t.getBoundingClientRect().top+scrollY-150;scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});

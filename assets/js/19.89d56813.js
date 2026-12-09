@@ -1,0 +1,2 @@
+/* 9/12: segna quando la finestra di accesso o iscrizione e' stata scorsa */
+(function(){var d=document.getElementById('tmc-detail'); if(!d) return; d.addEventListener('scroll',function(){d.classList.toggle('tv-scorso',d.scrollTop>16);},{passive:true});})();
